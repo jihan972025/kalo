@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Name -->
+    <string name="app_name">Kalo</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">Kalo에 오신 것을 환영합니다</string>
+    <string name="onboarding_desc_1">건강한 라이프스타일을 위한 개인 영양 추적 앱</string>
+    <string name="onboarding_title_2">식사를 기록하세요</string>
+    <string name="onboarding_desc_2">사진만 찍으면 즉시 영양 분석 결과를 받아보세요</string>
+    <string name="onboarding_title_3">진행 상황을 모니터링하세요</string>
+    <string name="onboarding_desc_3">일간, 주간, 월간 칼로리 추세를 확인하세요</string>
+    <string name="onboarding_title_4">목표를 달성하세요</string>
+    <string name="onboarding_desc_4">개인 맞춤 칼로리 권장량으로 목표를 지켜보세요</string>
+    <string name="onboarding_step_2">2단계 / 4단계</string>
+    <string name="onboarding_step_3">3단계 / 4단계</string>
+    <string name="onboarding_progress_50">50% 완료</string>
+    <string name="onboarding_progress_75">75% 완료</string>
+    <string name="skip">건너뛰기</string>
+    <string name="back">뒤로</string>
+    <string name="next">다음</string>
+    <string name="get_started">시작하기</string>
+    <string name="physical_metrics">신체 지표</string>
+    <string name="physical_metrics_desc">건강 여정을 맞춤화하기 위해 자신에 대해 알려주세요.</string>
+    <string name="physical_metrics_info">이 지표들은 기초대사량을 계산하고 목표에 가장 효과적인 칼로리 목표를 제안하는 데 도움을 줍니다.</string>
+    <string name="activity_and_goals">활동 &amp; 목표</string>
+    <string name="how_active_are_you">얼마나 활동적이신가요?</string>
+    <string name="activity_level_desc">정확한 칼로리 필요량을 계산하기 위해 일상적인 활동 수준을 선택하세요.</string>
+    <string name="sedentary_desc">사무직, 거의 운동하지 않음</string>
+    <string name="lightly_active_desc">주 1-3일 가벼운 운동</string>
+    <string name="moderately_active_desc">주 3-5일 보통 운동</string>
+    <string name="very_active_desc">주 6-7일 격한 운동</string>
+    <string name="metabolic_breakdown">대사 분석</string>
+    <string name="recommended_goal">권장 목표</string>
+    <string name="weight_loss">체중 감량</string>
+    <string name="manual_override">수동 설정</string>
+    <string name="youre_all_set">준비 완료!</string>
+    <string name="welcome_journey">kalo와 함께하는 손쉬운 건강 여정에 오신 것을 환영합니다.</string>
+    <string name="nutritious_foundation">영양의 기초</string>
+    <string name="ai_meal_tracking">AI 식사 추적</string>
+    <string name="water_reminders">물 섭취 알림</string>
+    <string name="activity_sync">활동 동기화</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_analyze">분석</string>
+    <string name="nav_history">기록</string>
+    <string name="nav_profile">프로필</string>
+
+    <!-- MainActivity -->
+    <string name="main_title">음식 분석</string>
+    <string name="take_photo">사진 촬영</string>
+    <string name="choose_photo">갤러리에서 선택</string>
+    <string name="gallery_feature">갤러리 기능</string>
+
+    <!-- AnalysisActivity -->
+    <string name="analyzing">음식을 분석 중입니다…</string>
+    <string name="ai_analyzing">AI가 영양 성분을 분석하고 있습니다</string>
+    <string name="analysis_failed">분석에 실패했습니다. 다시 시도해주세요.</string>
+
+    <!-- ResultActivity -->
+    <string name="analysis_result">분석 결과</string>
+    <string name="calorie_info">칼로리 정보</string>
+    <string name="total_calories">총 칼로리</string>
+    <string name="kcal">kcal</string>
+    <string name="daily_limit">일일 제한</string>
+    <string name="ingredients">재료</string>
+    <string name="nutrition_breakdown">영양소 분석</string>
+    <string name="protein">단백질</string>
+    <string name="carbohydrates">탄수화물</string>
+    <string name="carbs">탄수화물</string>
+    <string name="fat">지방</string>
+    <string name="photo_location">사진 위치</string>
+    <string name="save">일지에 저장</string>
+    <string name="retake">다시 촬영</string>
+    <string name="retake_photo">다시 촬영</string>
+    <string name="saved_to_diary">일지에 저장되었습니다!</string>
+    <string name="ingredient_breakdown">재료 분석</string>
+    <string name="total_calories_label">총 칼로리</string>
+    <string name="daily_limit_label">일일 제한</string>
+    <string name="confidence_message">AI 어시스턴트가 %d%% 신뢰도로 재료를 식별했습니다.</string>
+    <string name="food_name_placeholder">아보카도 연어 샐러드</string>
+
+    <!-- ProfileActivity -->
+    <string name="profile_title">프로필</string>
+    <string name="personal_info">개인 정보</string>
+    <string name="age">나이</string>
+    <string name="height">키 (cm)</string>
+    <string name="weight">체중 (kg)</string>
+    <string name="gender">성별</string>
+    <string name="male">남성</string>
+    <string name="female">여성</string>
+    <string name="activity_level">활동 수준</string>
+    <string name="sedentary">앉아서 생활</string>
+    <string name="lightly_active">가벼운 활동</string>
+    <string name="moderately_active">보통 활동</string>
+    <string name="very_active">많은 활동</string>
+    <string name="extra_active">매우 많은 활동</string>
+    <string name="health_metrics">건강 지표</string>
+    <string name="bmi">체질량지수</string>
+    <string name="body_fat">체지방률</string>
+    <string name="recommended_daily_goal">권장 일일 목표</string>
+    <string name="personal_metrics">개인 측정값</string>
+    <string name="gender_identity">성별</string>
+    <string name="other">기타</string>
+    <string name="years">세</string>
+    <string name="cm">cm</string>
+    <string name="kg">kg</string>
+    <string name="calculated_estimates">계산된 추정치</string>
+    <string name="kcal_per_day">kcal / 일</string>
+    <string name="bmr_label">기초대사량</string>
+    <string name="basal_metabolic_rate">안정 상태의 대사율</string>
+    <string name="tdee_label">총 에너지 소비량</string>
+    <string name="total_daily_expenditure">일일 총 소비 에너지</string>
+    <string name="save_profile">프로필 저장</string>
+    <string name="updates_note">변경사항은 모든 기록에 즉시 반영됩니다.</string>
+    <string name="language">언어</string>
+    <string name="select_language">언어 선택</string>
+    <string name="korean">한국어</string>
+    <string name="english">English</string>
+    <string name="japanese">日本語</string>
+    <string name="chinese">中文</string>
+    <string name="spanish">Español</string>
+    <string name="french">Français</string>
+    <string name="german">Deutsch</string>
+    <string name="vietnamese">Tiếng Việt</string>
+    <string name="thai">ไทย</string>
+    <string name="portuguese">Português</string>
+    <string name="language_changed">언어가 변경되었습니다. 앱을 재시작하세요.</string>
+
+    <!-- HistoryActivity -->
+    <string name="history_title">기록</string>
+    <string name="daily">일간</string>
+    <string name="weekly">주간</string>
+    <string name="monthly">월간</string>
+    <string name="kcal_left">남은 칼로리</string>
+    <string name="within_goal">목표 내</string>
+    <string name="consumed">섭취</string>
+    <string name="goal">목표</string>
+    <string name="burned">소모</string>
+    <string name="daily_calorie_goal">일일 칼로리 목표</string>
+    <string name="maintain_weight">현재 체중 유지</string>
+    <string name="edit">편집</string>
+    <string name="today_meals">오늘의 식사</string>
+    <string name="weekly_trend">주간 추이</string>
+    <string name="weekly_chart_placeholder">주간 칼로리 추이 차트\n(데이터와 함께 구현됩니다)</string>
+
+    <!-- Weekly Stats -->
+    <string name="calorie_trends">칼로리 추이</string>
+    <string name="last_7_days">지난 7일 실적</string>
+    <string name="kcal_avg">평균 칼로리</string>
+    <string name="avg_week">이번 주 평균</string>
+    <string name="avg_daily_intake">평균 일일 섭취량</string>
+    <string name="mon">월</string>
+    <string name="tue">화</string>
+    <string name="wed">수</string>
+    <string name="thu">목</string>
+    <string name="fri">금</string>
+    <string name="sat">토</string>
+    <string name="sun">일</string>
+    <string name="summary">요약</string>
+    <string name="average_daily_intake">평균 일일 섭취량</string>
+    <string name="peak_day">최고 섭취일</string>
+    <string name="saturday">토요일</string>
+    <string name="nutrient_balance">영양소 균형</string>
+
+    <!-- Monthly Stats -->
+    <string name="daily_calorie_intake">일일 칼로리 섭취량</string>
+    <string name="avg_day">평균/일</string>
+    <string name="vs_last_month">지난달 대비</string>
+    <string name="target">목표</string>
+    <string name="highest_day">최고 섭취일</string>
+    <string name="lowest_day">최저 섭취일</string>
+    <string name="day_1">1일</string>
+    <string name="day_15">15일</string>
+    <string name="day_30">30일</string>
+    <string name="goal_adherence_rate">목표 달성률</string>
+    <string name="avg_daily">일일 평균</string>
+    <string name="total_monthly">월간 총계</string>
+    <string name="sept_12th">9월 12일</string>
+    <string name="sept_28th">9월 28일</string>
+
+    <!-- Daily Status -->
+    <string name="below_goal">목표 이하</string>
+    <string name="over_goal">목표 초과</string>
+    <string name="meal_nutrients_format" formatted="false">단백질: %dg · 탄수화물: %dg · 지방: %dg</string>
+
+    <!-- Common -->
+    <string name="cancel">취소</string>
+    <string name="ok">확인</string>
+
+    <!-- 활동 수준 Array -->
+    <string-array name="activity_levels">
+        <item>@string/sedentary</item>
+        <item>@string/lightly_active</item>
+        <item>@string/moderately_active</item>
+        <item>@string/very_active</item>
+        <item>@string/extra_active</item>
+    </string-array>
+</resources>

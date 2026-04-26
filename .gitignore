@@ -1,0 +1,35 @@
+# Gradle
+.gradle/
+build/
+**/build/
+gradle-app.setting
+!gradle-wrapper.jar
+.gradletasknamecache
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+captures/
+.navigation/
+*.hprof
+
+# Local config
+local.properties
+
+# Signing keys / secrets
+*.jks
+*.keystore
+keystore.properties
+key.properties
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Logs
+*.log
+
+# Claude / tooling
+.claude/

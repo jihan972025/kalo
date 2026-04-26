@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Name -->
+    <string name="app_name">Kalo</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">欢迎使用 Kalo</string>
+    <string name="onboarding_desc_1">您的个人营养追踪器，助您更健康的生活方式</string>
+    <string name="onboarding_title_2">记录您的餐食</string>
+    <string name="onboarding_desc_2">只需拍照即可获得即时营养分析</string>
+    <string name="onboarding_title_3">监测进度</string>
+    <string name="onboarding_desc_3">查看每日、每周和每月的卡路里趋势</string>
+    <string name="onboarding_title_4">实现您的目标</string>
+    <string name="onboarding_desc_4">通过个性化卡路里建议保持目标</string>
+    <string name="onboarding_step_2">第2步 / 共4步</string>
+    <string name="onboarding_step_3">第3步 / 共4步</string>
+    <string name="onboarding_progress_50">完成50%</string>
+    <string name="onboarding_progress_75">完成75%</string>
+    <string name="skip">跳过</string>
+    <string name="back">返回</string>
+    <string name="next">下一步</string>
+    <string name="get_started">开始使用</string>
+    <string name="physical_metrics">身体指标</string>
+    <string name="physical_metrics_desc">告诉我们关于您的信息，帮助我们个性化您的健康之旅。</string>
+    <string name="physical_metrics_info">这些指标帮助我们计算您的基础代谢率，并为您的目标建议最有效的卡路里目标。</string>
+    <string name="activity_and_goals">活动 &amp; 目标</string>
+    <string name="how_active_are_you">您的活动量如何？</string>
+    <string name="activity_level_desc">选择您的日常活动水平，以帮助我们准确计算您的卡路里需求。</string>
+    <string name="sedentary_desc">办公室工作，很少运动</string>
+    <string name="lightly_active_desc">每周1-3天轻度运动</string>
+    <string name="moderately_active_desc">每周3-5天中度运动</string>
+    <string name="very_active_desc">每周6-7天剧烈运动</string>
+    <string name="metabolic_breakdown">代谢分析</string>
+    <string name="recommended_goal">推荐目标</string>
+    <string name="weight_loss">减重</string>
+    <string name="manual_override">手动设置</string>
+    <string name="youre_all_set">一切就绪！</string>
+    <string name="welcome_journey">欢迎与kalo一起开启轻松的健康之旅。</string>
+    <string name="nutritious_foundation">营养基础</string>
+    <string name="ai_meal_tracking">AI膳食追踪</string>
+    <string name="water_reminders">饮水提醒</string>
+    <string name="activity_sync">活动同步</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_analyze">分析</string>
+    <string name="nav_history">历史</string>
+    <string name="nav_profile">个人资料</string>
+
+    <!-- MainActivity -->
+    <string name="main_title">食品分析</string>
+    <string name="take_photo">拍照</string>
+    <string name="choose_photo">从相册选择</string>
+    <string name="gallery_feature">相册功能</string>
+
+    <!-- AnalysisActivity -->
+    <string name="analyzing">正在分析您的食物…</string>
+    <string name="ai_analyzing">AI正在分析营养成分</string>
+    <string name="analysis_failed">分析失败。请重试。</string>
+
+    <!-- ResultActivity -->
+    <string name="analysis_result">分析结果</string>
+    <string name="calorie_info">卡路里信息</string>
+    <string name="total_calories">总卡路里</string>
+    <string name="kcal">kcal</string>
+    <string name="daily_limit">每日限制</string>
+    <string name="ingredients">成分</string>
+    <string name="nutrition_breakdown">营养成分分析</string>
+    <string name="protein">蛋白质</string>
+    <string name="carbs">碳水化合物</string>
+    <string name="fat">脂肪</string>
+    <string name="photo_location">照片位置</string>
+    <string name="save">保存到日记</string>
+    <string name="retake">重拍</string>
+    <string name="saved_to_diary">已保存到日记！</string>
+
+    <!-- ProfileActivity -->
+    <string name="profile_title">个人资料</string>
+    <string name="personal_info">个人信息</string>
+    <string name="age">Age</string>
+    <string name="height">Height (cm)</string>
+    <string name="weight">Weight (kg)</string>
+    <string name="gender">性别</string>
+    <string name="male">Male</string>
+    <string name="female">Female</string>
+    <string name="activity_level">Activity Level</string>
+    <string name="sedentary">Sedentary</string>
+    <string name="lightly_active">Lightly Active</string>
+    <string name="moderately_active">Moderately Active</string>
+    <string name="very_active">Very Active</string>
+    <string name="extra_active">Extra Active</string>
+    <string name="health_metrics">健康指标</string>
+    <string name="bmi">BMI</string>
+    <string name="body_fat">Body Fat</string>
+    <string name="recommended_daily_goal">Recommended Daily Goal</string>
+    <string name="personal_metrics">PERSONAL METRICS</string>
+    <string name="gender_identity">Gender Identity</string>
+    <string name="other">Other</string>
+    <string name="years">years</string>
+    <string name="cm">cm</string>
+    <string name="kg">kg</string>
+    <string name="calculated_estimates">CALCULATED ESTIMATES</string>
+    <string name="kcal_per_day">kcal / day</string>
+    <string name="bmr_label">BMR</string>
+    <string name="basal_metabolic_rate">Basal Metabolic Rate</string>
+    <string name="tdee_label">TDEE</string>
+    <string name="total_daily_expenditure">Total Daily Expenditure</string>
+    <string name="save_profile">Save Profile</string>
+    <string name="updates_note">Updates will take effect immediately across all tracking logs.</string>
+    <string name="language">Language</string>
+    <string name="select_language">Select Language</string>
+    <string name="korean">한국어</string>
+    <string name="english">English</string>
+    <string name="japanese">日本語</string>
+    <string name="chinese">中文</string>
+    <string name="spanish">Español</string>
+    <string name="french">Français</string>
+    <string name="german">Deutsch</string>
+    <string name="vietnamese">Tiếng Việt</string>
+    <string name="thai">ไทย</string>
+    <string name="portuguese">Português</string>
+    <string name="language_changed">语言已更改。请重新启动应用。</string>
+
+    <!-- HistoryActivity -->
+    <string name="history_title">历史</string>
+    <string name="daily">每日</string>
+    <string name="weekly">每周</string>
+    <string name="monthly">每月</string>
+    <string name="kcal_left">剩余卡路里</string>
+    <string name="within_goal">目标内</string>
+    <string name="consumed">摄入</string>
+    <string name="goal">目标</string>
+    <string name="burned">消耗</string>
+    <string name="daily_calorie_goal">每日卡路里目标</string>
+    <string name="maintain_weight">保持当前体重</string>
+    <string name="edit">编辑</string>
+    <string name="today_meals">今日餐食</string>
+    <string name="weekly_trend">每周趋势</string>
+    <string name="weekly_chart_placeholder">Weekly calorie trend chart\n(Chart will be implemented with data)</string>
+
+    <!-- Weekly Stats -->
+    <string name="calorie_trends">卡路里趋势</string>
+    <string name="last_7_days">Last 7 days performance</string>
+    <string name="kcal_avg">KCAL AVG</string>
+    <string name="avg_week">本周平均</string>
+    <string name="avg_daily_intake">Avg Daily Intake</string>
+    <string name="mon">周一</string>
+    <string name="tue">周二</string>
+    <string name="wed">周三</string>
+    <string name="thu">周四</string>
+    <string name="fri">周五</string>
+    <string name="sat">周六</string>
+    <string name="sun">周日</string>
+    <string name="summary">摘要</string>
+    <string name="average_daily_intake">平均每日摄入量</string>
+    <string name="peak_day">最高摄入日</string>
+    <string name="saturday">星期六</string>
+    <string name="nutrient_balance">营养平衡</string>
+
+    <!-- Monthly Stats -->
+    <string name="daily_calorie_intake">每日卡路里摄入</string>
+    <string name="avg_day">平均/天</string>
+    <string name="vs_last_month">与上月相比</string>
+    <string name="target">目标</string>
+    <string name="highest_day">Highest Day</string>
+    <string name="lowest_day">Lowest Day</string>
+    <string name="day_1">第1天</string>
+    <string name="day_15">第15天</string>
+    <string name="day_30">第30天</string>
+    <string name="goal_adherence_rate">目标达成率</string>
+    <string name="avg_daily">每日平均</string>
+    <string name="total_monthly">月度总计</string>
+    <string name="sept_12th">9月12日</string>
+    <string name="sept_28th">9月28日</string>
+
+    <!-- Common -->
+    <string name="cancel">取消</string>
+    <string name="ok">确定</string>
+
+    <!-- Activity Level Array -->
+    <string-array name="activity_levels">
+        <item>@string/sedentary</item>
+        <item>@string/lightly_active</item>
+        <item>@string/moderately_active</item>
+        <item>@string/very_active</item>
+        <item>@string/extra_active</item>
+    </string-array>
+</resources>

@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Name -->
+    <string name="app_name">Kalo</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">Bem-vindo ao Kalo</string>
+    <string name="onboarding_desc_1">Seu rastreador de nutrição pessoal para um estilo de vida mais saudável</string>
+    <string name="onboarding_title_2">Rastreie Suas Refeições</string>
+    <string name="onboarding_desc_2">Simplesmente tire uma foto e obtenha análise nutricional instantânea</string>
+    <string name="onboarding_title_3">Monitore o Progresso</string>
+    <string name="onboarding_desc_3">Visualize suas tendências de calorias diárias, semanais e mensais</string>
+    <string name="onboarding_title_4">Alcance Seus Objetivos</string>
+    <string name="onboarding_desc_4">Mantenha-se no caminho com recomendações de calorias personalizadas</string>
+    <string name="onboarding_step_2">PASSO 2 DE 4</string>
+    <string name="onboarding_step_3">PASSO 3 DE 4</string>
+    <string name="onboarding_progress_50">50% Completo</string>
+    <string name="onboarding_progress_75">75% Completo</string>
+    <string name="skip">Pular</string>
+    <string name="back">Voltar</string>
+    <string name="next">Próximo</string>
+    <string name="get_started">Começar</string>
+    <string name="physical_metrics">Métricas Físicas</string>
+    <string name="physical_metrics_desc">Conte-nos um pouco sobre você para nos ajudar a personalizar sua jornada de bem-estar.</string>
+    <string name="physical_metrics_info">Essas métricas nos ajudam a calcular seu TMB e sugerir as metas calóricas mais eficazes para seus objetivos.</string>
+    <string name="activity_and_goals">Atividade &amp; Objetivos</string>
+    <string name="how_active_are_you">Quão ativo você é?</string>
+    <string name="activity_level_desc">Selecione seu nível de atividade diária típica para nos ajudar a calcular suas necessidades calóricas com precisão.</string>
+    <string name="sedentary_desc">Trabalho de escritório, muito pouco exercício</string>
+    <string name="lightly_active_desc">Exercício leve 1-3 dias/semana</string>
+    <string name="moderately_active_desc">Exercício moderado 3-5 dias/semana</string>
+    <string name="very_active_desc">Exercício intenso 6-7 dias/semana</string>
+    <string name="metabolic_breakdown">Detalhamento Metabólico</string>
+    <string name="recommended_goal">Meta Recomendada</string>
+    <string name="weight_loss">Perda de Peso</string>
+    <string name="manual_override">Configuração Manual</string>
+    <string name="youre_all_set">Você está pronto!</string>
+    <string name="welcome_journey">Bem-vindo à sua jornada rumo ao bem-estar sem esforço com kalo.</string>
+    <string name="nutritious_foundation">Fundação Nutritiva</string>
+    <string name="ai_meal_tracking">Rastreamento de Refeições com IA</string>
+    <string name="water_reminders">Lembretes de Água</string>
+    <string name="activity_sync">Sincronização de Atividade</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_analyze">Analisar</string>
+    <string name="nav_history">Histórico</string>
+    <string name="nav_profile">Perfil</string>
+
+    <!-- MainActivity -->
+    <string name="main_title">Análise de Alimentos</string>
+    <string name="take_photo">Tirar Foto</string>
+    <string name="choose_photo">Escolher da Galeria</string>
+    <string name="gallery_feature">Recurso de galeria</string>
+
+    <!-- AnalysisActivity -->
+    <string name="analyzing">Analisando sua comida…</string>
+    <string name="ai_analyzing">IA está analisando o conteúdo nutricional</string>
+    <string name="analysis_failed">Análise falhou. Por favor, tente novamente.</string>
+
+    <!-- ResultActivity -->
+    <string name="analysis_result">Resultado da Análise</string>
+    <string name="calorie_info">Informação de Calorias</string>
+    <string name="total_calories">Calorias Totais</string>
+    <string name="kcal">kcal</string>
+    <string name="daily_limit">Limite Diário</string>
+    <string name="ingredients">Ingredientes</string>
+    <string name="nutrition_breakdown">Detalhamento Nutricional</string>
+    <string name="protein">Proteína</string>
+    <string name="carbs">Carboidratos</string>
+    <string name="fat">Gordura</string>
+    <string name="photo_location">Localização da Foto</string>
+    <string name="save">Salvar no Diário</string>
+    <string name="retake">Tirar Novamente</string>
+    <string name="saved_to_diary">Salvo no diário!</string>
+
+    <!-- ProfileActivity -->
+    <string name="profile_title">Perfil</string>
+    <string name="personal_info">Informações Pessoais</string>
+    <string name="age">Idade</string>
+    <string name="height">Altura (cm)</string>
+    <string name="weight">Peso (kg)</string>
+    <string name="gender">Gênero</string>
+    <string name="male">Masculino</string>
+    <string name="female">Feminino</string>
+    <string name="activity_level">Nível de Atividade</string>
+    <string name="sedentary">Sedentário</string>
+    <string name="lightly_active">Levemente Ativo</string>
+    <string name="moderately_active">Moderadamente Ativo</string>
+    <string name="very_active">Muito Ativo</string>
+    <string name="extra_active">Extremamente Ativo</string>
+    <string name="health_metrics">Métricas de Saúde</string>
+    <string name="bmi">IMC</string>
+    <string name="body_fat">Gordura Corporal</string>
+    <string name="recommended_daily_goal">Meta Diária Recomendada</string>
+    <string name="personal_metrics">MÉTRICAS PESSOAIS</string>
+    <string name="gender_identity">Identidade de Gênero</string>
+    <string name="other">Outro</string>
+    <string name="years">anos</string>
+    <string name="cm">cm</string>
+    <string name="kg">kg</string>
+    <string name="calculated_estimates">ESTIMATIVAS CALCULADAS</string>
+    <string name="kcal_per_day">kcal / dia</string>
+    <string name="bmr_label">TMB</string>
+    <string name="basal_metabolic_rate">Taxa Metabólica Basal</string>
+    <string name="tdee_label">TDEE</string>
+    <string name="total_daily_expenditure">Gasto Energético Diário Total</string>
+    <string name="save_profile">Salvar Perfil</string>
+    <string name="updates_note">As atualizações terão efeito imediato em todos os registros de rastreamento.</string>
+    <string name="language">Idioma</string>
+    <string name="select_language">Selecionar Idioma</string>
+    <string name="korean">한국어</string>
+    <string name="english">English</string>
+    <string name="japanese">日本語</string>
+    <string name="chinese">中文</string>
+    <string name="spanish">Español</string>
+    <string name="french">Français</string>
+    <string name="german">Deutsch</string>
+    <string name="vietnamese">Tiếng Việt</string>
+    <string name="thai">ไทย</string>
+    <string name="portuguese">Português</string>
+    <string name="language_changed">Idioma alterado. Reinicie o aplicativo para aplicar.</string>
+
+    <!-- HistoryActivity -->
+    <string name="history_title">Histórico</string>
+    <string name="daily">Diário</string>
+    <string name="weekly">Semanal</string>
+    <string name="monthly">Mensal</string>
+    <string name="kcal_left">KCAL RESTANTES</string>
+    <string name="within_goal">Dentro da Meta</string>
+    <string name="consumed">Consumido</string>
+    <string name="goal">Meta</string>
+    <string name="burned">Queimado</string>
+    <string name="daily_calorie_goal">Meta Diária de Calorias</string>
+    <string name="maintain_weight">Manter seu peso atual</string>
+    <string name="edit">Editar</string>
+    <string name="today_meals">Refeições de Hoje</string>
+    <string name="weekly_trend">Tendência Semanal</string>
+    <string name="weekly_chart_placeholder">Gráfico de tendência de calorias semanais\n(O gráfico será implementado com dados)</string>
+
+    <!-- Weekly Stats -->
+    <string name="calorie_trends">Tendências de Calorias</string>
+    <string name="last_7_days">Desempenho dos últimos 7 dias</string>
+    <string name="kcal_avg">KCAL MÉDIA</string>
+    <string name="avg_week">média esta semana</string>
+    <string name="avg_daily_intake">Ingestão Diária Média</string>
+    <string name="mon">SEG</string>
+    <string name="tue">TER</string>
+    <string name="wed">QUA</string>
+    <string name="thu">QUI</string>
+    <string name="fri">SEX</string>
+    <string name="sat">SÁB</string>
+    <string name="sun">DOM</string>
+    <string name="summary">Resumo</string>
+    <string name="average_daily_intake">Ingestão Diária Média</string>
+    <string name="peak_day">Dia de Pico</string>
+    <string name="saturday">Sábado</string>
+    <string name="nutrient_balance">Equilíbrio Nutricional</string>
+
+    <!-- Monthly Stats -->
+    <string name="daily_calorie_intake">INGESTÃO DIÁRIA DE CALORIAS</string>
+    <string name="avg_day">média/dia</string>
+    <string name="vs_last_month">vs mês passado</string>
+    <string name="target">META</string>
+    <string name="highest_day">Dia Mais Alto</string>
+    <string name="lowest_day">Dia Mais Baixo</string>
+    <string name="day_1">Dia 1</string>
+    <string name="day_15">Dia 15</string>
+    <string name="day_30">Dia 30</string>
+    <string name="goal_adherence_rate">Taxa de Adesão à Meta</string>
+    <string name="avg_daily">Média Diária</string>
+    <string name="total_monthly">Total Mensal</string>
+    <string name="sept_12th">12 de Set</string>
+    <string name="sept_28th">28 de Set</string>
+
+    <!-- Common -->
+    <string name="cancel">Cancelar</string>
+    <string name="ok">OK</string>
+
+    <!-- Daily Status -->
+    <string name="below_goal">Abaixo da Meta</string>
+    <string name="over_goal">Acima da Meta</string>
+    <string name="meal_nutrients_format" formatted="false">P: %dg · C: %dg · G: %dg</string>
+
+    <!-- Activity Level Array -->
+    <string-array name="activity_levels">
+        <item>@string/sedentary</item>
+        <item>@string/lightly_active</item>
+        <item>@string/moderately_active</item>
+        <item>@string/very_active</item>
+        <item>@string/extra_active</item>
+    </string-array>
+</resources>

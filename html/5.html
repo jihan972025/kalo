@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Statistics - Vitality Core</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-surface-variant": "#404943",
+                        "primary-container": "#2d6a4f",
+                        "on-secondary-fixed": "#002113",
+                        "error": "#ba1a1a",
+                        "on-error-container": "#93000a",
+                        "tertiary-container": "#4d6553",
+                        "on-tertiary-fixed-variant": "#354c3b",
+                        "surface-tint": "#2c694e",
+                        "background": "#fcf9f8",
+                        "surface-dim": "#dcd9d9",
+                        "surface-bright": "#fcf9f8",
+                        "on-tertiary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "inverse-on-surface": "#f3f0ef",
+                        "on-tertiary-container": "#c6e1ca",
+                        "on-secondary-container": "#327053",
+                        "surface-container": "#f0eded",
+                        "on-primary-fixed-variant": "#0e5138",
+                        "on-background": "#1b1b1b",
+                        "inverse-surface": "#313030",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-fixed": "#b0f1cc",
+                        "surface-container-high": "#eae7e7",
+                        "on-secondary": "#ffffff",
+                        "tertiary": "#364d3c",
+                        "tertiary-fixed": "#cee9d3",
+                        "surface": "#fcf9f8",
+                        "on-primary": "#ffffff",
+                        "primary-fixed": "#b1f0ce",
+                        "outline": "#707973",
+                        "on-surface": "#1b1b1b",
+                        "inverse-primary": "#95d4b3",
+                        "secondary-container": "#b0f1cc",
+                        "error-container": "#ffdad6",
+                        "on-secondary-fixed-variant": "#0c5136",
+                        "on-primary-fixed": "#002114",
+                        "surface-container-low": "#f6f3f2",
+                        "primary-fixed-dim": "#95d4b3",
+                        "surface-variant": "#e5e2e1",
+                        "on-tertiary-fixed": "#092012",
+                        "secondary": "#2b694d",
+                        "surface-container-highest": "#e5e2e1",
+                        "primary": "#0f5238",
+                        "tertiary-fixed-dim": "#b3cdb7",
+                        "outline-variant": "#bfc9c1",
+                        "secondary-fixed-dim": "#94d4b1",
+                        "on-primary-container": "#a8e7c5"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "lg": "24px",
+                        "xl": "32px",
+                        "sm": "8px",
+                        "xs": "4px",
+                        "gutter": "16px",
+                        "md": "16px",
+                        "margin": "20px",
+                        "base": "4px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "label-sm": ["Inter"],
+                        "headline-sm": ["Inter"],
+                        "body-md": ["Inter"],
+                        "body-sm": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "label-lg": ["Inter"],
+                        "label-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "label-sm": ["10px", {"lineHeight": "14px", "fontWeight": "500"}],
+                        "headline-sm": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                        "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "500"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            background-color: #fcf9f8;
+            font-family: 'Inter', sans-serif;
+            color: #1b1b1b;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .chart-gradient {
+            background: linear-gradient(180deg, rgba(45, 106, 79, 0.1) 0%, rgba(45, 106, 79, 0) 100%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background min-h-screen pb-24">
+
+<main class="px-margin pt-gutter space-y-xl">
+<!-- Tab Navigation -->
+<nav class="flex p-1 bg-surface-container-low rounded-xl">
+<button class="flex-1 py-2 text-label-lg font-label-lg rounded-lg bg-surface-container-lowest shadow-sm text-primary">Daily</button>
+<button class="flex-1 py-2 text-label-lg font-label-lg text-on-surface-variant hover:text-primary transition-colors">Weekly</button>
+<button class="flex-1 py-2 text-label-lg font-label-lg text-on-surface-variant hover:text-primary transition-colors">Monthly</button>
+</nav>
+<!-- Daily View: Progress Ring Section -->
+<section class="flex flex-col items-center">
+<div class="relative w-64 h-64 flex items-center justify-center">
+<!-- Background Circle -->
+<svg class="absolute inset-0 w-full h-full -rotate-90">
+<circle class="text-surface-container-high" cx="128" cy="128" fill="transparent" r="110" stroke="currentColor" stroke-width="16"></circle>
+<!-- Progress Circle (Emerald) -->
+<circle class="text-primary transition-all duration-700" cx="128" cy="128" fill="transparent" r="110" stroke="currentColor" stroke-dasharray="691" stroke-dashoffset="172" stroke-linecap="round" stroke-width="16"></circle>
+</svg>
+<div class="text-center z-10">
+<span class="block text-headline-lg font-headline-lg text-on-background">1,640</span>
+<span class="block text-label-md font-label-md text-outline uppercase tracking-widest">kcal left</span>
+<div class="mt-2 inline-flex items-center gap-1 px-3 py-1 bg-secondary-container rounded-full text-on-secondary-container">
+<span class="material-symbols-outlined text-[16px]">check_circle</span>
+<span class="text-label-sm font-label-sm">Within Goal</span>
+</div>
+</div>
+</div>
+<div class="flex justify-between w-full mt-gutter px-sm">
+<div class="text-center">
+<span class="block text-headline-sm font-headline-sm text-on-background">560</span>
+<span class="block text-label-sm font-label-sm text-outline">Consumed</span>
+</div>
+<div class="text-center">
+<span class="block text-headline-sm font-headline-sm text-on-background">2,200</span>
+<span class="block text-label-sm font-label-sm text-outline">Goal</span>
+</div>
+<div class="text-center">
+<span class="block text-headline-sm font-headline-sm text-on-background">185</span>
+<span class="block text-label-sm font-label-sm text-outline">Burned</span>
+</div>
+</div>
+</section>
+<!-- Goal Setting Card -->
+<section class="bg-surface-container-lowest rounded-[24px] p-gutter shadow-[0_4px_12px_rgba(0,0,0,0.04)] border border-stone-100">
+<div class="flex justify-between items-center mb-sm">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-tertiary-container flex items-center justify-center text-on-tertiary-container">
+<span class="material-symbols-outlined">target</span>
+</div>
+<div>
+<h3 class="text-body-md font-label-lg text-on-background">Daily Calorie Goal</h3>
+<p class="text-label-md font-label-md text-outline">Maintain your current weight</p>
+</div>
+</div>
+<button class="text-primary font-label-lg hover:underline transition-all">Edit</button>
+</div>
+<div class="mt-md flex items-center gap-4">
+<div class="flex-1 h-3 bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full w-3/4"></div>
+</div>
+<span class="text-body-sm font-label-lg text-on-background">2,200 kcal</span>
+</div>
+</section>
+<!-- Meal List -->
+<section class="space-y-md">
+<div class="flex justify-between items-center">
+<h2 class="text-headline-sm font-headline-sm text-on-background">Today's Meals</h2>
+
+</div>
+<div class="space-y-sm">
+<!-- Meal Card 1 -->
+<div class="bg-white rounded-2xl p-md shadow-[0_4px_12px_rgba(0,0,0,0.04)] flex gap-gutter items-center border border-slate-50">
+<div class="w-16 h-16 rounded-xl overflow-hidden flex-shrink-0">
+<img alt="Salad photo" class="w-full h-full object-cover" data-alt="Vibrant healthy buddha bowl with avocado, quinoa, chickpeas, and fresh greens on a light ceramic plate with soft morning light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxtaRJBsPvZRHyZAU0Zeth6A6qU_rXvHzUknEiJT1pP6F3vkkQF74ZjTI0472cB9IZ5Z2j6JjDPgAS5wGrjSfsEi9a8VkpxkFnpbPc8CriwHx1v68wm7jnado5wu9YjwMLmz8agTP6qHCZERjox91YS9L1-E2cvRDoP0bjoJzgIINFOcIJSsAwhjX3WyGUg7MxlhkvhuFwy4iY_11X6qVz8az5MnUXqtXt_wDcUYIX9DUN8F043JHJgyZkwJw2Ma1arW2uOWyuswxJ"/>
+</div>
+<div class="flex-grow">
+<div class="flex justify-between items-start">
+<h4 class="font-label-lg text-label-lg text-on-surface">Grilled Chicken Salad</h4>
+<span class="font-label-lg text-label-lg text-primary">420 kcal</span>
+</div>
+<div class="flex items-center gap-1 mt-1 text-outline font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[16px]" data-icon="schedule">schedule</span>
+<span>12:45 PM</span>
+<span class="mx-1">•</span>
+<span class="material-symbols-outlined text-[16px]" data-icon="location_on">location_on</span>
+<span>Gangnam-gu</span>
+</div>
+<div class="flex gap-2 mt-2">
+<span class="px-2 py-0.5 bg-tertiary-fixed text-primary font-label-sm text-label-sm rounded-full">High Protein</span>
+<span class="px-2 py-0.5 bg-tertiary-fixed text-primary font-label-sm text-label-sm rounded-full">Low Carb</span>
+</div>
+</div>
+</div>
+<!-- Meal Card 2 -->
+<div class="bg-white rounded-2xl p-md shadow-[0_4px_12px_rgba(0,0,0,0.04)] flex gap-gutter items-center border border-slate-50">
+<div class="w-16 h-16 rounded-xl overflow-hidden flex-shrink-0">
+<img alt="Toast photo" class="w-full h-full object-cover" data-alt="Artisanal avocado toast on sourdough with a poached egg and chili flakes, captured in a clean minimalist overhead shot" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDYb9plXOpQMj3vZ9-99gdlUUv45UTkuHA5OX9FnhF99yAxEibxkBNY2h3beu_-flaxpzvUiRmw2yE2kmW9Yqg4MA8aZgekUVEralhlWlqeMHryZpnP5e1By4PKbhINACU7Rbo9_UNgeFpvuKb9yBDj0IqUxbpCNW5qTZyn7DAPvkt9iQRjVDZ0gdHRODR5_Z9HnswdscQSEBZTVsYq1RjVtf9JGgTqTPd2prtx2O43Fihfih-etkajSIdgvoQZtqtWaO6dswSLi7iM"/>
+</div>
+<div class="flex-grow">
+<div class="flex justify-between items-start">
+<h4 class="font-label-lg text-label-lg text-on-surface">Avocado Sourdough</h4>
+<span class="font-label-lg text-label-lg text-primary">310 kcal</span>
+</div>
+<div class="flex items-center gap-1 mt-1 text-outline font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[16px]" data-icon="schedule">schedule</span>
+<span>08:30 AM</span>
+<span class="mx-1">•</span>
+<span class="material-symbols-outlined text-[16px]" data-icon="home">home</span>
+<span>At Home</span>
+</div>
+<div class="flex gap-2 mt-2">
+<span class="px-2 py-0.5 bg-tertiary-fixed text-primary font-label-sm text-label-sm rounded-full">Vegetarian</span>
+</div>
+</div>
+</div>
+<!-- Meal Card 3 -->
+<div class="bg-white rounded-2xl p-md shadow-[0_4px_12px_rgba(0,0,0,0.04)] flex gap-gutter items-center border border-slate-50 opacity-80">
+<div class="w-16 h-16 rounded-xl overflow-hidden flex-shrink-0">
+<img alt="Smoothie bowl" class="w-full h-full object-cover" data-alt="Deep purple acai bowl topped with banana slices, granola, and honey drizzle in a coconut shell bowl with tropical vibes" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCymrWirOKJ9Rn1Zqz8b0Up3iZ6KKfWZ5HKGkhsJ0q571P64cF67BVXUnrWp5rCnOFLXka2HzABcZMO-QTwmC2CBufXv3daDaKk4fFiNkpE5sR5sCel4Uk80cYy06p3RR2XvX9QeWXkNawuyXxII48bs9NnZXD2Y6aUiI3uvFRofwLZ5b-Da6Hbo7vefiyugrDXZ45L4Ypb0c6Geg3fWlT8_x3MWRJn_aOXOOf4dFbxxxD845HoNzGXsftTKEcUNyEifRYg4R9M3b5F"/>
+</div>
+<div class="flex-grow">
+<div class="flex justify-between items-start">
+<h4 class="font-label-lg text-label-lg text-on-surface">Berry Acai Bowl</h4>
+<span class="font-label-lg text-label-lg text-primary">285 kcal</span>
+</div>
+<div class="flex items-center gap-1 mt-1 text-outline font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[16px]" data-icon="schedule">schedule</span>
+<span>04:15 PM</span>
+<span class="mx-1">•</span>
+<span class="material-symbols-outlined text-[16px]" data-icon="restaurant">restaurant</span>
+<span>Vitality Cafe</span>
+</div>
+<div class="flex gap-2 mt-2">
+<span class="px-2 py-0.5 bg-tertiary-fixed text-primary font-label-sm text-label-sm rounded-full">Antioxidants</span>
+<span class="px-2 py-0.5 bg-tertiary-fixed text-primary font-label-sm text-label-sm rounded-full">Vegan</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-20 pb-safe px-4 bg-white/80 backdrop-blur-md border-t border-stone-100 shadow-[0_-4px_12px_rgba(0,0,0,0.04)]">
+<a class="flex flex-col items-center justify-center text-stone-400 px-4 py-1 hover:text-emerald-600 transition-all duration-300 ease-out" href="#">
+<span class="material-symbols-outlined" data-icon="edit_calendar">edit_calendar</span>
+<span class="text-[11px] font-semibold tracking-wide uppercase mt-1">Journal</span>
+</a>
+<a class="flex flex-col items-center justify-center text-emerald-700 bg-emerald-50 rounded-xl px-4 py-1 transition-all duration-300 ease-out" href="#">
+<span class="material-symbols-outlined" data-icon="bar_chart" style="font-variation-settings: 'FILL' 1;">bar_chart</span>
+<span class="text-[11px] font-semibold tracking-wide uppercase mt-1">Stats</span>
+</a>
+<a class="flex flex-col items-center justify-center text-stone-400 px-4 py-1 hover:text-emerald-600 transition-all duration-300 ease-out" href="#">
+<span class="material-symbols-outlined" data-icon="target">target</span>
+<span class="text-[11px] font-semibold tracking-wide uppercase mt-1">Goals</span>
+</a>
+<a class="flex flex-col items-center justify-center text-stone-400 px-4 py-1 hover:text-emerald-600 transition-all duration-300 ease-out" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="text-[11px] font-semibold tracking-wide uppercase mt-1">Profile</span>
+</a>
+</nav>
+<!-- Floating Action Button Contextual Check -->
+<!-- Suppressed on Stats screen as per instructions (Hide FAB on Details/Settings/Transactional) -->
+</body></html>

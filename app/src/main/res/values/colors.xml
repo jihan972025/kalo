@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Material Design 3 Colors -->
+    <color name="primary">#0F5238</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="primary_container">#2D6A4F</color>
+    <color name="on_primary_container">#A8E7C5</color>
+    <color name="primary_fixed">#B1F0CE</color>
+    <color name="primary_fixed_dim">#95D4B3</color>
+    <color name="on_primary_fixed">#002114</color>
+    <color name="on_primary_fixed_variant">#0E5138</color>
+
+    <color name="secondary">#2B694D</color>
+    <color name="on_secondary">#FFFFFF</color>
+    <color name="secondary_container">#B0F1CC</color>
+    <color name="on_secondary_container">#327053</color>
+
+    <color name="tertiary">#364D3C</color>
+    <color name="on_tertiary">#FFFFFF</color>
+    <color name="tertiary_container">#4D6553</color>
+    <color name="on_tertiary_container">#C6E1CA</color>
+    <color name="tertiary_fixed">#CEE9D3</color>
+    <color name="tertiary_fixed_dim">#B3CDB7</color>
+    <color name="on_tertiary_fixed">#092012</color>
+    <color name="on_tertiary_fixed_variant">#354C3B</color>
+
+    <color name="secondary_fixed">#B0F1CC</color>
+    <color name="secondary_fixed_dim">#94D4B1</color>
+    <color name="on_secondary_fixed">#002113</color>
+    <color name="on_secondary_fixed_variant">#0C5136</color>
+
+    <color name="error">#BA1A1A</color>
+    <color name="on_error">#FFFFFF</color>
+    <color name="error_container">#FFDAD6</color>
+    <color name="on_error_container">#93000A</color>
+
+    <color name="warning">#FF9800</color>
+    <color name="on_warning">#FFFFFF</color>
+    <color name="warning_container">#FFE0B2</color>
+    <color name="on_warning_container">#E65100</color>
+
+    <color name="background">#FCF9F8</color>
+    <color name="on_background">#1B1B1B</color>
+
+    <color name="surface">#FCF9F8</color>
+    <color name="on_surface">#1B1B1B</color>
+    <color name="surface_variant">#E5E2E1</color>
+    <color name="on_surface_variant">#404943</color>
+
+    <color name="surface_dim">#DCD9D9</color>
+    <color name="surface_bright">#FCF9F8</color>
+    <color name="surface_container_lowest">#FFFFFF</color>
+    <color name="surface_container_low">#F6F3F2</color>
+    <color name="surface_container">#F0EDED</color>
+    <color name="surface_container_high">#EAE7E7</color>
+    <color name="surface_container_highest">#E5E2E1</color>
+
+    <color name="outline">#707973</color>
+    <color name="outline_variant">#BFC9C1</color>
+
+    <color name="inverse_surface">#313030</color>
+    <color name="inverse_on_surface">#F3F0EF</color>
+    <color name="inverse_primary">#95D4B3</color>
+
+    <color name="surface_tint">#2C694E</color>
+
+    <!-- Additional Colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <!-- Figma Custom Bottom Nav Colors -->
+    <color name="color_4_120_87">#FF047857</color>
+    <color name="color_168_162_158">#FFA8A29E</color>
+    <color name="color_236_253_245">#FFECFDF5</color>
+</resources>

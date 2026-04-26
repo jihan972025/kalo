@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "surface-container-highest": "#e5e2e1",
+            "error": "#ba1a1a",
+            "outline-variant": "#bfc9c1",
+            "background": "#fcf9f8",
+            "on-secondary-fixed-variant": "#0c5136",
+            "tertiary-container": "#4d6553",
+            "primary": "#0f5238",
+            "primary-fixed": "#b1f0ce",
+            "secondary-fixed": "#b0f1cc",
+            "on-primary-fixed": "#002114",
+            "on-primary-container": "#a8e7c5",
+            "secondary-container": "#b0f1cc",
+            "on-tertiary-fixed-variant": "#354c3b",
+            "tertiary-fixed": "#cee9d3",
+            "tertiary": "#364d3c",
+            "primary-fixed-dim": "#95d4b3",
+            "on-tertiary-container": "#c6e1ca",
+            "error-container": "#ffdad6",
+            "on-secondary-fixed": "#002113",
+            "on-error": "#ffffff",
+            "on-secondary-container": "#327053",
+            "on-tertiary": "#ffffff",
+            "on-primary-fixed-variant": "#0e5138",
+            "surface-container-lowest": "#ffffff",
+            "surface-container": "#f0eded",
+            "surface": "#fcf9f8",
+            "secondary-fixed-dim": "#94d4b1",
+            "surface-dim": "#dcd9d9",
+            "outline": "#707973",
+            "surface-container-low": "#f6f3f2",
+            "on-secondary": "#ffffff",
+            "on-tertiary-fixed": "#092012",
+            "on-primary": "#ffffff",
+            "surface-container-high": "#eae7e7",
+            "on-surface-variant": "#404943",
+            "inverse-on-surface": "#f3f0ef",
+            "on-background": "#1b1b1b",
+            "secondary": "#2b694d",
+            "on-surface": "#1b1b1b",
+            "inverse-surface": "#313030",
+            "inverse-primary": "#95d4b3",
+            "surface-variant": "#e5e2e1",
+            "surface-bright": "#fcf9f8",
+            "on-error-container": "#93000a",
+            "tertiary-fixed-dim": "#b3cdb7",
+            "surface-tint": "#2c694e",
+            "primary-container": "#2d6a4f"
+          },
+          "spacing": {
+            "md": "16px",
+            "lg": "24px",
+            "xl": "32px",
+            "margin": "20px",
+            "xs": "4px",
+            "base": "4px",
+            "sm": "8px",
+            "gutter": "16px"
+          },
+          "fontFamily": {
+            "body-sm": ["Inter"],
+            "label-md": ["Inter"],
+            "body-md": ["Inter"],
+            "label-lg": ["Inter"],
+            "label-sm": ["Inter"],
+            "headline-md": ["Inter"],
+            "body-lg": ["Inter"],
+            "headline-sm": ["Inter"],
+            "headline-lg": ["Inter"]
+          },
+          "fontSize": {
+            "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+            "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "500"}],
+            "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+            "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600"}],
+            "label-sm": ["10px", {"lineHeight": "14px", "fontWeight": "500"}],
+            "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+            "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+            "headline-sm": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+            "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    body {
+      background-color: #fcf9f8;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body-md text-on-background min-h-screen flex flex-col">
+<!-- TopAppBar -->
+<header class="bg-slate-50 dark:bg-gray-950 border-b border-slate-100 dark:border-gray-800 docked full-width top-0 z-50">
+<div class="flex items-center justify-between px-5 h-16 w-full max-w-md mx-auto">
+<button class="text-emerald-700 dark:text-emerald-500 hover:bg-slate-100 dark:hover:bg-gray-800 transition-colors active:scale-95 duration-150 p-2 rounded-full">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="text-xl font-bold tracking-tighter text-emerald-800 dark:text-emerald-400 font-inter antialiased tracking-tight">kalo</h1>
+<div class="w-10"></div> <!-- Spacer for centering -->
+</div>
+</header>
+<main class="flex-1 w-full max-w-md mx-auto px-margin pt-xl pb-32">
+<!-- Progress Indicator -->
+<div class="mb-xl">
+<div class="flex justify-between items-center mb-sm">
+<span class="font-label-lg text-primary uppercase">Step 2 of 4</span>
+<span class="font-label-md text-outline">50% Complete</span>
+</div>
+<div class="h-2 w-full bg-tertiary-container/20 rounded-full overflow-hidden">
+<div class="h-full bg-primary w-1/2 rounded-full"></div>
+</div>
+</div>
+<!-- Header Section -->
+<section class="mb-xl">
+<h2 class="font-headline-lg text-on-surface mb-sm">Physical Metrics</h2>
+<p class="font-body-md text-on-surface-variant">Tell us a bit about yourself to help us personalize your wellness journey.</p>
+</section>
+<!-- Form Section -->
+<form class="space-y-lg">
+<!-- Gender Selection -->
+<div class="space-y-sm">
+<label class="font-label-lg text-on-surface-variant block ml-xs">Gender</label>
+<div class="grid grid-cols-3 gap-sm">
+<button class="flex flex-col items-center justify-center py-md px-sm rounded-xl bg-surface-container-low border-2 border-transparent hover:border-primary/30 transition-all active:scale-95 focus:border-primary focus:bg-white group" type="button">
+<span class="material-symbols-outlined text-primary mb-xs">male</span>
+<span class="font-label-md">Male</span>
+</button>
+<button class="flex flex-col items-center justify-center py-md px-sm rounded-xl bg-surface-container-low border-2 border-primary bg-white hover:border-primary/30 transition-all active:scale-95 group" type="button">
+<span class="material-symbols-outlined text-primary mb-xs" style="font-variation-settings: 'FILL' 1;">female</span>
+<span class="font-label-md text-primary">Female</span>
+</button>
+<button class="flex flex-col items-center justify-center py-md px-sm rounded-xl bg-surface-container-low border-2 border-transparent hover:border-primary/30 transition-all active:scale-95 focus:border-primary focus:bg-white group" type="button">
+<span class="material-symbols-outlined text-primary mb-xs">transgender</span>
+<span class="font-label-md">Other</span>
+</button>
+</div>
+</div>
+<!-- Age Input -->
+<div class="space-y-sm">
+<label class="font-label-lg text-on-surface-variant block ml-xs" for="age">Age</label>
+<div class="relative flex items-center">
+<input class="w-full h-14 pl-md pr-xl bg-surface-container-low border-none rounded-xl font-body-lg focus:ring-2 focus:ring-primary focus:bg-white transition-all outline-none" id="age" placeholder="25" type="number"/>
+<span class="absolute right-md font-label-lg text-outline">years</span>
+</div>
+</div>
+<!-- Height Input -->
+<div class="space-y-sm">
+<label class="font-label-lg text-on-surface-variant block ml-xs" for="height">Height</label>
+<div class="relative flex items-center">
+<input class="w-full h-14 pl-md pr-xl bg-surface-container-low border-none rounded-xl font-body-lg focus:ring-2 focus:ring-primary focus:bg-white transition-all outline-none" id="height" placeholder="170" type="number"/>
+<span class="absolute right-md font-label-lg text-outline">cm</span>
+</div>
+</div>
+<!-- Weight Input -->
+<div class="space-y-sm">
+<label class="font-label-lg text-on-surface-variant block ml-xs" for="weight">Weight</label>
+<div class="relative flex items-center">
+<input class="w-full h-14 pl-md pr-xl bg-surface-container-low border-none rounded-xl font-body-lg focus:ring-2 focus:ring-primary focus:bg-white transition-all outline-none" id="weight" placeholder="65" type="number"/>
+<span class="absolute right-md font-label-lg text-outline">kg</span>
+</div>
+</div>
+</form>
+<!-- Contextual Info Card -->
+<div class="mt-xl p-md bg-secondary-container/30 rounded-xl flex gap-md items-start">
+<span class="material-symbols-outlined text-primary">info</span>
+<p class="font-body-sm text-on-secondary-container">These metrics help us calculate your BMR and suggest the most effective calorie targets for your goals.</p>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-between items-center px-6 pb-8 pt-4 bg-white/80 dark:bg-gray-900/80 backdrop-blur-md shadow-[0_-4px_12px_rgba(0,0,0,0.04)] rounded-t-3xl border-t border-slate-100 dark:border-gray-800">
+<!-- Back Button -->
+<button class="flex items-center justify-center text-slate-500 px-6 py-3 hover:opacity-90 transition-opacity active:scale-[0.98] duration-200">
+<span class="material-symbols-outlined mr-2">chevron_left</span>
+<span class="text-[12px] font-medium uppercase tracking-widest">Back</span>
+</button>
+<!-- Next Button (Active State) -->
+<button class="flex items-center justify-center bg-emerald-700 text-white rounded-full px-8 py-3 my-2 hover:opacity-90 transition-opacity active:scale-[0.98] duration-200">
+<span class="text-[12px] font-medium uppercase tracking-widest mr-2">Next</span>
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</nav>
+</body></html>

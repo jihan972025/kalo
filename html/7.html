@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary-fixed": "#b0f1cc",
+                    "surface-container-highest": "#e5e2e1",
+                    "on-surface": "#1b1b1b",
+                    "tertiary": "#364d3c",
+                    "on-primary-fixed-variant": "#0e5138",
+                    "on-error-container": "#93000a",
+                    "surface-container-low": "#f6f3f2",
+                    "on-surface-variant": "#404943",
+                    "surface-bright": "#fcf9f8",
+                    "outline": "#707973",
+                    "on-secondary-fixed": "#002113",
+                    "error": "#ba1a1a",
+                    "surface-container": "#f0eded",
+                    "on-tertiary-container": "#c6e1ca",
+                    "primary-fixed": "#b1f0ce",
+                    "surface-container-high": "#eae7e7",
+                    "primary": "#0f5238",
+                    "background": "#fcf9f8",
+                    "on-primary": "#ffffff",
+                    "outline-variant": "#bfc9c1",
+                    "error-container": "#ffdad6",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary": "#ffffff",
+                    "on-tertiary-fixed": "#092012",
+                    "inverse-surface": "#313030",
+                    "primary-fixed-dim": "#95d4b3",
+                    "on-tertiary": "#ffffff",
+                    "surface-tint": "#2c694e",
+                    "surface-dim": "#dcd9d9",
+                    "secondary-container": "#b0f1cc",
+                    "primary-container": "#2d6a4f",
+                    "on-primary-container": "#a8e7c5",
+                    "tertiary-container": "#4d6553",
+                    "secondary": "#2b694d",
+                    "surface": "#fcf9f8",
+                    "tertiary-fixed-dim": "#b3cdb7",
+                    "on-tertiary-fixed-variant": "#354c3b",
+                    "on-error": "#ffffff",
+                    "inverse-on-surface": "#f3f0ef",
+                    "secondary-fixed-dim": "#94d4b1",
+                    "on-secondary-fixed-variant": "#0c5136",
+                    "on-primary-fixed": "#002114"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "gutter": "16px",
+                    "base": "4px",
+                    "lg": "24px",
+                    "sm": "8px",
+                    "margin": "20px",
+                    "xl": "32px",
+                    "xs": "4px",
+                    "md": "16px"
+            },
+            "fontFamily": {
+                    "headline-sm": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "headline-md": ["Inter"],
+                    "label-lg": ["Inter"],
+                    "body-sm": ["Inter"],
+                    "label-sm": ["Inter"],
+                    "headline-lg": ["Inter"],
+                    "body-md": ["Inter"],
+                    "label-md": ["Inter"]
+            },
+            "fontSize": {
+                    "headline-sm": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                    "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "label-sm": ["10px", {"lineHeight": "14px", "fontWeight": "500"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "500"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .tap-highlight-transparent { -webkit-tap-highlight-color: transparent; }
+        .chart-container {
+            background: linear-gradient(180deg, rgba(177, 240, 206, 0.1) 0%, rgba(252, 249, 248, 0) 100%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen flex flex-col items-center">
+<main class="w-full max-w-screen-xl flex-1 px-margin py-lg pb-32">
+<!-- Tab Switcher -->
+<div class="flex p-1.5 bg-surface-container rounded-xl gap-1">
+<button class="flex-1 py-2 font-label-lg text-label-lg rounded-lg text-on-surface-variant hover:bg-surface-container-low transition-colors">Daily</button>
+<button class="flex-1 py-2 font-label-lg text-label-lg rounded-lg text-on-surface-variant hover:bg-surface-container-low transition-colors">Weekly</button>
+<button class="flex-1 py-2 font-label-lg text-label-lg rounded-lg bg-surface-container-lowest text-primary shadow-sm">Monthly</button>
+</div>
+<!-- Hero Chart Card -->
+<section class="bg-surface-container-lowest rounded-[24px] p-md shadow-[0_4px_12px_rgba(27,27,27,0.04)] border border-surface-container overflow-hidden">
+<div class="flex justify-between items-start mb-lg">
+<div>
+<h2 class="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest">Daily Calorie Intake</h2>
+<p class="font-headline-md text-headline-md text-on-surface">2,140 <span class="font-body-sm text-body-sm text-on-surface-variant font-normal">avg/day</span></p>
+</div>
+<div class="flex items-center gap-1.5 px-2.5 py-1 bg-secondary-fixed rounded-full">
+<span class="material-symbols-outlined text-[16px] text-on-secondary-fixed" data-icon="trending_up">trending_up</span>
+<span class="font-label-sm text-label-sm text-on-secondary-fixed">8% vs last month</span>
+</div>
+</div>
+<!-- Asymmetric Chart Visualization -->
+<div class="relative h-48 w-full flex items-end justify-between px-2 chart-container rounded-xl border border-primary-fixed/20">
+<!-- Target Reference Line -->
+<div class="absolute w-full border-t border-dashed border-error/30 top-1/3 left-0 flex items-start px-2">
+<span class="text-[9px] font-bold text-error uppercase tracking-tighter opacity-70">Target: 2,000</span>
+</div>
+<!-- Mock Chart Bars for Visual Density -->
+<div class="w-1.5 bg-primary/20 rounded-t-full h-[40%]"></div>
+<div class="w-1.5 bg-primary/20 rounded-t-full h-[55%]"></div>
+<div class="w-1.5 bg-primary/20 rounded-t-full h-[30%]"></div>
+<div class="w-1.5 bg-primary/40 rounded-t-full h-[65%]"></div>
+<div class="w-1.5 bg-primary/40 rounded-t-full h-[75%]"></div>
+<div class="w-1.5 bg-primary/30 rounded-t-full h-[45%]"></div>
+<div class="w-1.5 bg-primary/30 rounded-t-full h-[50%]"></div>
+<div class="w-1.5 bg-primary rounded-t-full h-[85%]"></div>
+<div class="w-1.5 bg-primary rounded-t-full h-[60%]"></div>
+<div class="w-1.5 bg-primary/60 rounded-t-full h-[90%]"></div>
+<div class="w-1.5 bg-primary/60 rounded-t-full h-[40%]"></div>
+<div class="w-1.5 bg-primary/40 rounded-t-full h-[55%]"></div>
+<div class="w-1.5 bg-primary/40 rounded-t-full h-[70%]"></div>
+<div class="w-1.5 bg-primary rounded-t-full h-[80%]"></div>
+<div class="w-1.5 bg-primary rounded-t-full h-[45%]"></div>
+<div class="w-1.5 bg-primary rounded-t-full h-[95%]"></div>
+<div class="w-1.5 bg-primary/40 rounded-t-full h-[35%]"></div>
+<div class="w-1.5 bg-primary/40 rounded-t-full h-[50%]"></div>
+<div class="w-1.5 bg-primary rounded-t-full h-[65%]"></div>
+<div class="w-1.5 bg-primary rounded-t-full h-[70%]"></div>
+</div>
+<div class="flex justify-between mt-md px-2">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Day 1</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Day 15</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Day 30</span>
+</div>
+</section>
+<!-- Bento Grid Statistics -->
+<div class="grid grid-cols-2 gap-md">
+<!-- Adherence Rate (Bento Wide) -->
+<div class="col-span-2 bg-primary-container rounded-[24px] p-md flex items-center justify-between">
+<div>
+<h3 class="font-label-md text-label-md text-on-primary-container opacity-80">Goal Adherence Rate</h3>
+<p class="font-headline-md text-headline-md text-on-primary-container">92.4%</p>
+</div>
+<div class="relative w-16 h-16 flex items-center justify-center">
+<svg class="w-full h-full transform -rotate-90">
+<circle class="text-on-primary-container/20" cx="32" cy="32" fill="transparent" r="28" stroke="currentColor" stroke-width="6"></circle>
+<circle class="text-primary-fixed" cx="32" cy="32" fill="transparent" r="28" stroke="currentColor" stroke-dasharray="175.9" stroke-dashoffset="14" stroke-width="6"></circle>
+</svg>
+<span class="absolute material-symbols-outlined text-primary-fixed" data-icon="check_circle" data-weight="fill">check_circle</span>
+</div>
+</div>
+<!-- Average Intake -->
+<div class="bg-surface-container-lowest border border-surface-container rounded-[24px] p-md shadow-sm">
+<div class="bg-secondary-container w-10 h-10 rounded-xl flex items-center justify-center mb-sm">
+<span class="material-symbols-outlined text-on-secondary-container" data-icon="restaurant">restaurant</span>
+</div>
+<h3 class="font-label-md text-label-md text-on-surface-variant">Avg Daily</h3>
+<p class="font-headline-sm text-headline-sm text-on-surface">2,140 kcal</p>
+</div>
+<!-- Total Monthly -->
+<div class="bg-surface-container-lowest border border-surface-container rounded-[24px] p-md shadow-sm">
+<div class="bg-tertiary-fixed w-10 h-10 rounded-xl flex items-center justify-center mb-sm">
+<span class="material-symbols-outlined text-on-tertiary-fixed" data-icon="calendar_month">calendar_month</span>
+</div>
+<h3 class="font-label-md text-label-md text-on-surface-variant">Total Monthly</h3>
+<p class="font-headline-sm text-headline-sm text-on-surface">64.2k <span class="text-label-sm font-normal">kcal</span></p>
+</div>
+<!-- Highest Day -->
+<div class="bg-surface-container-lowest border border-surface-container rounded-[24px] p-md shadow-sm">
+<h3 class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-error" data-icon="arrow_upward">arrow_upward</span> Highest Day
+                </h3>
+<p class="font-headline-sm text-headline-sm text-on-surface mt-base">2,850</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant opacity-60">Sept 12th</p>
+</div>
+<!-- Lowest Day -->
+<div class="bg-surface-container-lowest border border-surface-container rounded-[24px] p-md shadow-sm">
+<h3 class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-primary" data-icon="arrow_downward">arrow_downward</span> Lowest Day
+                </h3>
+<p class="font-headline-sm text-headline-sm text-on-surface mt-base">1,820</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant opacity-60">Sept 28th</p>
+</div>
+</div>
+
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-3 bg-white dark:bg-stone-900 rounded-t-[32px] border-t border-stone-100 dark:border-stone-800 shadow-[0_-4px_12px_rgba(0,0,0,0.04)]">
+<a class="flex flex-col items-center justify-center text-stone-400 dark:text-stone-500 px-5 py-2 hover:text-emerald-500 dark:hover:text-emerald-300 tap-highlight-transparent active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="description">description</span>
+<span class="text-[11px] font-medium tracking-wide font-['Inter']">Journal</span>
+</a>
+<a class="flex flex-col items-center justify-center text-emerald-700 dark:text-emerald-400 font-bold bg-emerald-50 dark:bg-emerald-900/30 rounded-2xl px-5 py-2 tap-highlight-transparent active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="equalizer" style="font-variation-settings: 'FILL' 1;">equalizer</span>
+<span class="text-[11px] font-medium tracking-wide font-['Inter']">Stats</span>
+</a>
+<a class="flex flex-col items-center justify-center text-stone-400 dark:text-stone-500 px-5 py-2 hover:text-emerald-500 dark:hover:text-emerald-300 tap-highlight-transparent active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="restaurant_menu">restaurant_menu</span>
+<span class="text-[11px] font-medium tracking-wide font-['Inter']">Plans</span>
+</a>
+<a class="flex flex-col items-center justify-center text-stone-400 dark:text-stone-500 px-5 py-2 hover:text-emerald-500 dark:hover:text-emerald-300 tap-highlight-transparent active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="text-[11px] font-medium tracking-wide font-['Inter']">Profile</span>
+</a>
+</nav>
+</body></html>

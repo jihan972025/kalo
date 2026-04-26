@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Name -->
+    <string name="app_name">Kalo</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">Kaloへようこそ</string>
+    <string name="onboarding_desc_1">より健康的なライフスタイルのための栄養トラッカー</string>
+    <string name="onboarding_title_2">食事を記録</string>
+    <string name="onboarding_desc_2">写真を撮るだけで栄養分析結果を取得</string>
+    <string name="onboarding_title_3">進捗を監視</string>
+    <string name="onboarding_desc_3">日次、週次、月次のカロリー傾向を表示</string>
+    <string name="onboarding_title_4">目標を達成</string>
+    <string name="onboarding_desc_4">パーソナライズされたカロリー推奨で目標を達成</string>
+    <string name="onboarding_step_2">ステップ2 / 4</string>
+    <string name="onboarding_step_3">ステップ3 / 4</string>
+    <string name="onboarding_progress_50">50%完了</string>
+    <string name="onboarding_progress_75">75%完了</string>
+    <string name="skip">スキップ</string>
+    <string name="back">戻る</string>
+    <string name="next">次へ</string>
+    <string name="get_started">始める</string>
+    <string name="physical_metrics">身体指標</string>
+    <string name="physical_metrics_desc">健康への旅をパーソナライズするために、あなた自身について教えてください。</string>
+    <string name="physical_metrics_info">これらの指標は、基礎代謝量を計算し、目標に最も効果的なカロリー目標を提案するのに役立ちます。</string>
+    <string name="activity_and_goals">活動 &amp; 目標</string>
+    <string name="how_active_are_you">どのくらい活動的ですか？</string>
+    <string name="activity_level_desc">カロリー必要量を正確に計算するために、日常的な活動レベルを選択してください。</string>
+    <string name="sedentary_desc">デスクワーク、ほとんど運動しない</string>
+    <string name="lightly_active_desc">週1-3日の軽い運動</string>
+    <string name="moderately_active_desc">週3-5日の中程度の運動</string>
+    <string name="very_active_desc">週6-7日の激しい運動</string>
+    <string name="metabolic_breakdown">代謝分析</string>
+    <string name="recommended_goal">推奨目標</string>
+    <string name="weight_loss">減量</string>
+    <string name="manual_override">手動設定</string>
+    <string name="youre_all_set">準備完了！</string>
+    <string name="welcome_journey">kaloで簡単に健康への旅を始めましょう。</string>
+    <string name="nutritious_foundation">栄養の基礎</string>
+    <string name="ai_meal_tracking">AI食事追跡</string>
+    <string name="water_reminders">水分補給リマインダー</string>
+    <string name="activity_sync">活動同期</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_analyze">分析</string>
+    <string name="nav_history">履歴</string>
+    <string name="nav_profile">プロフィール</string>
+
+    <!-- MainActivity -->
+    <string name="main_title">食品分析</string>
+    <string name="take_photo">写真を撮る</string>
+    <string name="choose_photo">ギャラリーから選択</string>
+    <string name="gallery_feature">ギャラリー機能</string>
+
+    <!-- AnalysisActivity -->
+    <string name="analyzing">食品を分析中…</string>
+    <string name="ai_analyzing">AIが栄養成分を分析しています</string>
+    <string name="analysis_failed">分析に失敗しました。もう一度お試しください。</string>
+
+    <!-- ResultActivity -->
+    <string name="analysis_result">分析結果</string>
+    <string name="calorie_info">カロリー情報</string>
+    <string name="total_calories">総カロリー</string>
+    <string name="kcal">kcal</string>
+    <string name="daily_limit">1日の制限</string>
+    <string name="ingredients">材料</string>
+    <string name="nutrition_breakdown">栄養素の内訳</string>
+    <string name="protein">タンパク質</string>
+    <string name="carbs">炭水化物</string>
+    <string name="fat">脂肪</string>
+    <string name="photo_location">写真の場所</string>
+    <string name="save">日記に保存</string>
+    <string name="retake">再撮影</string>
+    <string name="saved_to_diary">日記に保存されました！</string>
+
+    <!-- ProfileActivity -->
+    <string name="profile_title">プロフィール</string>
+    <string name="personal_info">個人情報</string>
+    <string name="age">Age</string>
+    <string name="height">Height (cm)</string>
+    <string name="weight">Weight (kg)</string>
+    <string name="gender">性別</string>
+    <string name="male">Male</string>
+    <string name="female">Female</string>
+    <string name="activity_level">Activity Level</string>
+    <string name="sedentary">Sedentary</string>
+    <string name="lightly_active">Lightly Active</string>
+    <string name="moderately_active">Moderately Active</string>
+    <string name="very_active">Very Active</string>
+    <string name="extra_active">Extra Active</string>
+    <string name="health_metrics">健康指標</string>
+    <string name="bmi">BMI</string>
+    <string name="body_fat">Body Fat</string>
+    <string name="recommended_daily_goal">Recommended Daily Goal</string>
+    <string name="personal_metrics">PERSONAL METRICS</string>
+    <string name="gender_identity">Gender Identity</string>
+    <string name="other">Other</string>
+    <string name="years">years</string>
+    <string name="cm">cm</string>
+    <string name="kg">kg</string>
+    <string name="calculated_estimates">CALCULATED ESTIMATES</string>
+    <string name="kcal_per_day">kcal / day</string>
+    <string name="bmr_label">BMR</string>
+    <string name="basal_metabolic_rate">Basal Metabolic Rate</string>
+    <string name="tdee_label">TDEE</string>
+    <string name="total_daily_expenditure">Total Daily Expenditure</string>
+    <string name="save_profile">Save Profile</string>
+    <string name="updates_note">Updates will take effect immediately across all tracking logs.</string>
+    <string name="language">Language</string>
+    <string name="select_language">Select Language</string>
+    <string name="korean">한국어</string>
+    <string name="english">English</string>
+    <string name="japanese">日本語</string>
+    <string name="chinese">中文</string>
+    <string name="spanish">Español</string>
+    <string name="french">Français</string>
+    <string name="german">Deutsch</string>
+    <string name="vietnamese">Tiếng Việt</string>
+    <string name="thai">ไทย</string>
+    <string name="portuguese">Português</string>
+    <string name="language_changed">言語が変更されました。アプリを再起動してください。</string>
+
+    <!-- HistoryActivity -->
+    <string name="history_title">履歴</string>
+    <string name="daily">日別</string>
+    <string name="weekly">週別</string>
+    <string name="monthly">月別</string>
+    <string name="kcal_left">残りカロリー</string>
+    <string name="within_goal">目標内</string>
+    <string name="consumed">摂取</string>
+    <string name="goal">目標</string>
+    <string name="burned">消費</string>
+    <string name="daily_calorie_goal">1日のカロリー目標</string>
+    <string name="maintain_weight">現在の体重を維持</string>
+    <string name="edit">編集</string>
+    <string name="today_meals">今日の食事</string>
+    <string name="weekly_trend">週間推移</string>
+    <string name="weekly_chart_placeholder">Weekly calorie trend chart\n(Chart will be implemented with data)</string>
+
+    <!-- Weekly Stats -->
+    <string name="calorie_trends">カロリー推移</string>
+    <string name="last_7_days">Last 7 days performance</string>
+    <string name="kcal_avg">KCAL AVG</string>
+    <string name="avg_week">今週の平均</string>
+    <string name="avg_daily_intake">Avg Daily Intake</string>
+    <string name="mon">月</string>
+    <string name="tue">火</string>
+    <string name="wed">水</string>
+    <string name="thu">木</string>
+    <string name="fri">金</string>
+    <string name="sat">土</string>
+    <string name="sun">日</string>
+    <string name="summary">概要</string>
+    <string name="average_daily_intake">1日平均摂取量</string>
+    <string name="peak_day">最高摂取日</string>
+    <string name="saturday">土曜日</string>
+    <string name="nutrient_balance">栄養バランス</string>
+
+    <!-- Monthly Stats -->
+    <string name="daily_calorie_intake">1日のカロリー摂取量</string>
+    <string name="avg_day">平均/日</string>
+    <string name="vs_last_month">先月比</string>
+    <string name="target">目標</string>
+    <string name="highest_day">Highest Day</string>
+    <string name="lowest_day">Lowest Day</string>
+    <string name="day_1">1日</string>
+    <string name="day_15">15日</string>
+    <string name="day_30">30日</string>
+    <string name="goal_adherence_rate">目標達成率</string>
+    <string name="avg_daily">1日平均</string>
+    <string name="total_monthly">月間合計</string>
+    <string name="sept_12th">9月12日</string>
+    <string name="sept_28th">9月28日</string>
+
+    <!-- Common -->
+    <string name="cancel">キャンセル</string>
+    <string name="ok">OK</string>
+
+    <!-- Activity Level Array -->
+    <string-array name="activity_levels">
+        <item>@string/sedentary</item>
+        <item>@string/lightly_active</item>
+        <item>@string/moderately_active</item>
+        <item>@string/very_active</item>
+        <item>@string/extra_active</item>
+    </string-array>
+</resources>

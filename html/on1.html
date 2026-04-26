@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-highest": "#e5e2e1",
+                    "error": "#ba1a1a",
+                    "outline-variant": "#bfc9c1",
+                    "background": "#fcf9f8",
+                    "on-secondary-fixed-variant": "#0c5136",
+                    "tertiary-container": "#4d6553",
+                    "primary": "#0f5238",
+                    "primary-fixed": "#b1f0ce",
+                    "secondary-fixed": "#b0f1cc",
+                    "on-primary-fixed": "#002114",
+                    "on-primary-container": "#a8e7c5",
+                    "secondary-container": "#b0f1cc",
+                    "on-tertiary-fixed-variant": "#354c3b",
+                    "tertiary-fixed": "#cee9d3",
+                    "tertiary": "#364d3c",
+                    "primary-fixed-dim": "#95d4b3",
+                    "on-tertiary-container": "#c6e1ca",
+                    "error-container": "#ffdad6",
+                    "on-secondary-fixed": "#002113",
+                    "on-error": "#ffffff",
+                    "on-secondary-container": "#327053",
+                    "on-tertiary": "#ffffff",
+                    "on-primary-fixed-variant": "#0e5138",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-container": "#f0eded",
+                    "surface": "#fcf9f8",
+                    "secondary-fixed-dim": "#94d4b1",
+                    "surface-dim": "#dcd9d9",
+                    "outline": "#707973",
+                    "surface-container-low": "#f6f3f2",
+                    "on-secondary": "#ffffff",
+                    "on-tertiary-fixed": "#092012",
+                    "on-primary": "#ffffff",
+                    "surface-container-high": "#eae7e7",
+                    "on-surface-variant": "#404943",
+                    "inverse-on-surface": "#f3f0ef",
+                    "on-background": "#1b1b1b",
+                    "secondary": "#2b694d",
+                    "on-surface": "#1b1b1b",
+                    "inverse-surface": "#313030",
+                    "inverse-primary": "#95d4b3",
+                    "surface-variant": "#e5e2e1",
+                    "surface-bright": "#fcf9f8",
+                    "on-error-container": "#93000a",
+                    "tertiary-fixed-dim": "#b3cdb7",
+                    "surface-tint": "#2c694e",
+                    "primary-container": "#2d6a4f"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "md": "16px",
+                    "lg": "24px",
+                    "xl": "32px",
+                    "margin": "20px",
+                    "xs": "4px",
+                    "base": "4px",
+                    "sm": "8px",
+                    "gutter": "16px"
+            },
+            "fontFamily": {
+                    "body-sm": ["Inter"],
+                    "label-md": ["Inter"],
+                    "body-md": ["Inter"],
+                    "label-lg": ["Inter"],
+                    "label-sm": ["Inter"],
+                    "headline-md": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "headline-sm": ["Inter"],
+                    "headline-lg": ["Inter"]
+            },
+            "fontSize": {
+                    "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "500"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                    "label-sm": ["10px", {"lineHeight": "14px", "fontWeight": "500"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "headline-sm": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .active-ring {
+            box-shadow: 0 0 0 2px theme('colors.primary');
+        }
+        body {
+            min-height: 100dvh;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen flex flex-col">
+<!-- TopAppBar -->
+<header class="bg-slate-50 dark:bg-gray-950 border-b border-slate-100 dark:border-gray-800 flex items-center justify-between px-5 h-16 w-full max-w-md mx-auto fixed top-0 left-0 right-0 z-40">
+<button class="hover:bg-slate-100 dark:hover:bg-gray-800 transition-colors active:scale-95 duration-150 p-2 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-emerald-700 dark:text-emerald-500" data-icon="arrow_back">arrow_back</span>
+</button>
+<h1 class="font-inter antialiased tracking-tight text-xl font-bold tracking-tighter text-emerald-800 dark:text-emerald-400">kalo</h1>
+<div class="w-10"></div> <!-- Spacer for centering -->
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow pt-24 pb-32 px-margin w-full max-w-md mx-auto flex flex-col">
+<section class="mb-xl shrink-0">
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-sm">Welcome to Kalo</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Choose your preferred language to begin your wellness journey.</p>
+</section>
+<!-- Selection Bento-like Cards - Scrollable Container -->
+<div class="space-y-gutter overflow-y-auto pr-1 -mr-1">
+<!-- English (Active/Selected State) -->
+<button class="w-full text-left bg-surface-container-lowest p-lg rounded-xl shadow-[0_4px_12px_rgba(0,0,0,0.04)] border-2 border-primary transition-all duration-200 group">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-md">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-primary" data-icon="language">language</span>
+</div>
+<div>
+<p class="font-label-lg text-label-lg text-on-surface">English</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Default Language</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-primary" data-icon="check_circle" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+</button>
+<!-- 한국어 -->
+<button class="w-full text-left bg-surface-container-lowest p-lg rounded-xl shadow-[0_4px_12px_rgba(0,0,0,0.04)] border-2 border-transparent hover:border-outline-variant transition-all duration-200 group">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-md">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="translate">translate</span>
+</div>
+<div>
+<p class="font-label-lg text-label-lg text-on-surface">한국어</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Korean</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-outline transition-colors" data-icon="radio_button_unchecked">radio_button_unchecked</span>
+</div>
+</button>
+<!-- 日本語 -->
+<button class="w-full text-left bg-surface-container-lowest p-lg rounded-xl shadow-[0_4px_12px_rgba(0,0,0,0.04)] border-2 border-transparent hover:border-outline-variant transition-all duration-200 group">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-md">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="public">public</span>
+</div>
+<div>
+<p class="font-label-lg text-label-lg text-on-surface">日本語</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Japanese</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-outline transition-colors" data-icon="radio_button_unchecked">radio_button_unchecked</span>
+</div>
+</button>
+<!-- 중국어 -->
+<button class="w-full text-left bg-surface-container-lowest p-lg rounded-xl shadow-[0_4px_12px_rgba(0,0,0,0.04)] border-2 border-transparent hover:border-outline-variant transition-all duration-200 group">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-md">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="translate">translate</span>
+</div>
+<div>
+<p class="font-label-lg text-label-lg text-on-surface">중국어</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Chinese</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-outline transition-colors" data-icon="radio_button_unchecked">radio_button_unchecked</span>
+</div>
+</button>
+<!-- 스페인어 -->
+<button class="w-full text-left bg-surface-container-lowest p-lg rounded-xl shadow-[0_4px_12px_rgba(0,0,0,0.04)] border-2 border-transparent hover:border-outline-variant transition-all duration-200 group">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-md">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="language">language</span>
+</div>
+<div>
+<p class="font-label-lg text-label-lg text-on-surface">스페인어</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Spanish</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-outline transition-colors" data-icon="radio_button_unchecked">radio_button_unchecked</span>
+</div>
+</button>
+<!-- 프랑스어 -->
+<button class="w-full text-left bg-surface-container-lowest p-lg rounded-xl shadow-[0_4px_12px_rgba(0,0,0,0.04)] border-2 border-transparent hover:border-outline-variant transition-all duration-200 group">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-md">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="public">public</span>
+</div>
+<div>
+<p class="font-label-lg text-label-lg text-on-surface">프랑스어</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">French</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-outline transition-colors" data-icon="radio_button_unchecked">radio_button_unchecked</span>
+</div>
+</button>
+<!-- 독일어 -->
+<button class="w-full text-left bg-surface-container-lowest p-lg rounded-xl shadow-[0_4px_12px_rgba(0,0,0,0.04)] border-2 border-transparent hover:border-outline-variant transition-all duration-200 group">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-md">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="translate">translate</span>
+</div>
+<div>
+<p class="font-label-lg text-label-lg text-on-surface">독일어</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">German</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-outline transition-colors" data-icon="radio_button_unchecked">radio_button_unchecked</span>
+</div>
+</button>
+<!-- 베트남어 -->
+<button class="w-full text-left bg-surface-container-lowest p-lg rounded-xl shadow-[0_4px_12px_rgba(0,0,0,0.04)] border-2 border-transparent hover:border-outline-variant transition-all duration-200 group">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-md">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="language">language</span>
+</div>
+<div>
+<p class="font-label-lg text-label-lg text-on-surface">베트남어</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Vietnamese</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-outline transition-colors" data-icon="radio_button_unchecked">radio_button_unchecked</span>
+</div>
+</button>
+<!-- 태국어 -->
+<button class="w-full text-left bg-surface-container-lowest p-lg rounded-xl shadow-[0_4px_12px_rgba(0,0,0,0.04)] border-2 border-transparent hover:border-outline-variant transition-all duration-200 group">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-md">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="translate">translate</span>
+</div>
+<div>
+<p class="font-label-lg text-label-lg text-on-surface">태국어</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Thai</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-outline transition-colors" data-icon="radio_button_unchecked">radio_button_unchecked</span>
+</div>
+</button>
+<!-- 포르투갈어 -->
+<button class="w-full text-left bg-surface-container-lowest p-lg rounded-xl shadow-[0_4px_12px_rgba(0,0,0,0.04)] border-2 border-transparent hover:border-outline-variant transition-all duration-200 group">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-md">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="public">public</span>
+</div>
+<div>
+<p class="font-label-lg text-label-lg text-on-surface">포르투갈어</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Portuguese</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-outline transition-colors" data-icon="radio_button_unchecked">radio_button_unchecked</span>
+</div>
+</button>
+</div>
+<!-- Decorative Asset -->
+<div class="mt-xl rounded-xl overflow-hidden shadow-sm h-32 w-full relative shrink-0">
+<img alt="Peaceful morning light" class="w-full h-full object-cover" data-alt="Abstract soft green and white flowing gradients representing wellness and clarity with organic shapes and gentle texture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDFYumKKM1l_a73IYMfADE1M351MaezH8pMdAA84Y5ze6tmgEWZtGknTThv2vWYtE_70AopP9_0VEno0zlKFDsJ0gMJXSpK20x5AY0kBLpb0ojWwaXxNGWknGvcV14OyjA5DKEuiBnVHy_62blRqYmuO_SEwh6gWiBtwsFmI7oe0LoyuOCveLQ3kkMpcF4nyrqu0MNS8zY0DY2xgV5F_pqvWOE_72K2VWbONb9ZCaM6KZcY0ETvHK55H0yYfNX_eMr1j3MZ6obJJ8I1"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
+</div>
+</main>
+<!-- BottomNavBar (Onboarding Mode) -->
+<nav class="bg-white/80 dark:bg-gray-900/80 backdrop-blur-md fixed bottom-0 left-0 w-full z-50 flex justify-between items-center px-6 pb-8 pt-4 shadow-[0_-4px_12px_rgba(0,0,0,0.04)] border-t border-slate-100 dark:border-gray-800">
+<!-- Back Button -->
+<button class="flex items-center justify-center text-slate-500 px-6 py-3 hover:opacity-90 transition-opacity active:scale-[0.98] transition-transform duration-200">
+<span class="material-symbols-outlined mr-2" data-icon="chevron_left">chevron_left</span>
+<span class="text-[12px] font-medium uppercase tracking-widest">Back</span>
+</button>
+<!-- Next Button (Active State) -->
+<button class="flex items-center justify-center bg-emerald-700 text-white rounded-full px-8 py-3 my-2 hover:opacity-90 transition-opacity active:scale-[0.98] transition-transform duration-200 shadow-lg">
+<span class="text-[12px] font-medium uppercase tracking-widest mr-2">Next</span>
+<span class="material-symbols-outlined" data-icon="chevron_right">chevron_right</span>
+</button>
+</nav>
+</body></html>

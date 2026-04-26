@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-low": "#f6f3f2",
+                    "primary-fixed-dim": "#95d4b3",
+                    "surface-variant": "#e5e2e1",
+                    "on-tertiary-fixed": "#092012",
+                    "surface-container-highest": "#e5e2e1",
+                    "secondary": "#2b694d",
+                    "primary": "#0f5238",
+                    "tertiary-fixed-dim": "#b3cdb7",
+                    "secondary-fixed-dim": "#94d4b1",
+                    "on-primary-container": "#a8e7c5",
+                    "outline-variant": "#bfc9c1",
+                    "tertiary": "#364d3c",
+                    "tertiary-fixed": "#cee9d3",
+                    "surface": "#fcf9f8",
+                    "on-primary": "#ffffff",
+                    "secondary-container": "#b0f1cc",
+                    "primary-fixed": "#b1f0ce",
+                    "outline": "#707973",
+                    "on-surface": "#1b1b1b",
+                    "inverse-primary": "#95d4b3",
+                    "error-container": "#ffdad6",
+                    "on-secondary-fixed-variant": "#0c5136",
+                    "on-primary-fixed": "#002114",
+                    "on-tertiary-container": "#c6e1ca",
+                    "on-secondary-container": "#327053",
+                    "on-primary-fixed-variant": "#0e5138",
+                    "on-background": "#1b1b1b",
+                    "inverse-surface": "#313030",
+                    "surface-container": "#f0eded",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-container-high": "#eae7e7",
+                    "secondary-fixed": "#b0f1cc",
+                    "on-secondary": "#ffffff",
+                    "primary-container": "#2d6a4f",
+                    "on-secondary-fixed": "#002113",
+                    "error": "#ba1a1a",
+                    "on-surface-variant": "#404943",
+                    "on-error-container": "#93000a",
+                    "tertiary-container": "#4d6553",
+                    "on-tertiary-fixed-variant": "#354c3b",
+                    "surface-dim": "#dcd9d9",
+                    "surface-tint": "#2c694e",
+                    "background": "#fcf9f8",
+                    "surface-bright": "#fcf9f8",
+                    "on-tertiary": "#ffffff",
+                    "on-error": "#ffffff",
+                    "inverse-on-surface": "#f3f0ef"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "xl": "32px",
+                    "sm": "8px",
+                    "lg": "24px",
+                    "md": "16px",
+                    "margin": "20px",
+                    "base": "4px",
+                    "gutter": "16px",
+                    "xs": "4px"
+            },
+            "fontFamily": {
+                    "label-md": ["Inter"],
+                    "label-lg": ["Inter"],
+                    "headline-lg": ["Inter"],
+                    "body-sm": ["Inter"],
+                    "body-md": ["Inter"],
+                    "label-sm": ["Inter"],
+                    "headline-sm": ["Inter"],
+                    "headline-md": ["Inter"],
+                    "body-lg": ["Inter"]
+            },
+            "fontSize": {
+                    "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "500"}],
+                    "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "label-sm": ["10px", {"lineHeight": "14px", "fontWeight": "500"}],
+                    "headline-sm": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .photo-grid-cell {
+            aspect-ratio: 1 / 1;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen flex flex-col">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-slate-50 dark:bg-slate-950 border-b border-slate-200 dark:border-slate-800 shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center h-16 px-5 w-full">
+<div class="flex items-center gap-3">
+
+<span class="text-xl font-bold tracking-tight text-green-800 dark:text-green-400">Kalo</span>
+</div>
+
+</div>
+</header>
+<!-- Main Content: Wellness Feed Grid -->
+<main class="flex-grow pt-16 pb-20">
+<div class="grid grid-cols-3 gap-[2px] w-full">
+<!-- Cell 1 -->
+<div class="photo-grid-cell overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="vibrant salad bowl with fresh greens, cherry tomatoes, and sliced avocado under bright natural sunlight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAtXp1V74UrI8Y8lHfhYgufB-68gdLaG_ZgnNuZ6koap0k1geJF1IoW-GMw9YOTvQqlhSTriepuCvl7y0bQCI0GApBEBL66Zdip76WTD6SaQFT-celmeJg683IPuXH7zdOSa2_KAngvVZMrVfefkeDhAovW13Qu4LcEAWxin9gZ4UHR0tFWltpExVzmWOaVJD1r003umPqST_D1VKlyMn3lRg2w_XUlFB--Kdx68nMFrCg_Y8cSEIFO2UkwFMrglMbh3Yj3fyXqqvU-"/>
+</div>
+<!-- Cell 2 -->
+<div class="photo-grid-cell overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="minimalist overhead shot of a healthy bowl with salmon, quinoa, and steamed vegetables on a light stone surface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBw42jlGJy6ebWDG_1xeyxMJTcy3KlG053EwweX8VhCp6FeXGQoyiF2783jEqMEsi44D2EXCynfO6iKKPYf0XjLmHpW4IB2wblxLeVys8iQkMh6YSkwbQlK0z9wSIAywqPSbz5WJmEbItffdwhGhWR7u0rMI1UxWrW_hzF3HcVgtMxWVxI4S6u5vWx20Gp7II1U3fkvgyzxzI8drkgGGKktMs2G1-95DcVRE76vPPStbpraoiqsKuV_8dYwndzvTBXjEfWE2Ntub14O"/>
+</div>
+<!-- Cell 3 -->
+<div class="photo-grid-cell overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="artisanal breakfast toast with fresh berries and nut butter on a white ceramic plate with soft shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD7Br8h7poieKjvKP2Zd25t-6dPH8p9NYC-oiNUDhmpxkVVTkyoevi-jC4J9Z0qWKnDKCZmneJQKEgMNrCjy1gRCEIU1nCYHn9FItxmYsb5EB8XmrcO4Z2RVuKqM50uguVj-m2zlb6QI7CacZeiOI9tZfTuMd_gPgEMXKIErM4RQ7bhKve-aaDyVFWGgfLfekpC1-udV4eOSgxTj9DET_C7sF9gue643p4-_WBlZGAPlFtk6MH8TWVaTVax7ZAQTdGZ6eWfvtdfPqCU"/>
+</div>
+<!-- Cell 4 -->
+<div class="photo-grid-cell overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="gourmet plated grilled chicken breast with asparagus and microgreens in a high-end restaurant style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWGUVqK1_5UsEBZYSyB0-Ix0dpVlWbyK-81ch2SS8DHYJf_6cgGVfuPZPVI5majiuwbbw8qKE8oPBphpjdbkksAHoMJyNktbpltLf81fEvsNfspTZ8slegdH9R2zdThkpVyfrC07sLHzqbqihLfAHA3Y5vrQT251iY3CvTcHVst0Vr_G6xpAyNcFYlqBE55B0Ptlx85gFbvL78Xh2jQc1sOumXXA4eAnqkWts8FcVUkvA-19PhrycuL31LnDrGRICGK3RfoA9iC-vC"/>
+</div>
+<!-- Cell 5 -->
+<div class="photo-grid-cell overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="top-down view of colorful exotic fruit platter featuring dragonfruit, mango, and passion fruit" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCadja1zQaWnaISWPYi1UXmSc-l71MJ0IMsq7ASbrTVw-80YOq2mH0XAiJq8wjS-Bm35lKE1OwjF9tmuO84kFjZi_ZCgwx4Wz41rccoxhJnGMAs0cXehQropV53LzFGLFrpgABqL1FenYsOKjDUq3e5It6ZPmvsZXLhfu3F0M9mz1cAAdXnCgvpArjFWPkHuLaNuwM6wvI2GiAZN3n8uS0szVsfzmEtLG5wQkptwSDYMRTfWNuT02RdTzExf5PUnPt8Iqxy-iAPl5h_"/>
+</div>
+<!-- Cell 6 -->
+<div class="photo-grid-cell overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="warm bowl of vegetable ramen with soft-boiled egg and fresh herbs, steam rising in soft morning light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBFg8_PvcmhkMo6N80mNjP4DVhQaNEsMOUX-FWrOhEwybh8s3KjYkU7qUTIcQBHQWmaaNZdPauyVtK_ifVJHAJpKelhzoUxhxPPjjC5hpCHtI6EVFOXIi0-B9ClZx4C3DxQUeWaQSuhW1JFpOC9IM4oqnL0y1dYaSn-TdQ9YoncH-YlEeKoGSVhojCJU9jPOKuH1iAW9LNdjuURqrInTOt8tKPf8K4WbAiQF5u6rywF58UBIh7gu7arO06UtFSjdsEPV9IGhXVvLVci"/>
+</div>
+<!-- Cell 7 -->
+<div class="photo-grid-cell overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Mediterranean chickpea and cucumber salad in a rustic wooden bowl against a neutral linen background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBM7RbsqUkhBsQ74tAvi3Mj-3DaE1srpkR3su8rZsXGHKHOPIiEoQ9MHaf1VUcVXG9YIg2lDrcbQglOxKJUDg1fAKdXuHqAmOWh-k61sIW-gGHQli4l3dC0uCBnOubqASfd7E5V-EQvphLeqLOFJiO3MJuKtaeXy6seWThW8X0MxoD6E6DihEOTKDxjxO7vH9oW2C2FKt3yNaZfsd7phPjBohI7H5EArXWETML3cTUbvNxumUqF_LTYOCIasZFL8pZVeXEmSo71uEht"/>
+</div>
+<!-- Cell 8 -->
+<div class="photo-grid-cell overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="zucchini pasta with cherry tomatoes and basil, close-up shot showing fresh textures and bright colors" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-aFcewvzapTdzzC5zJp0LYF3B0fJzF6p_MD_vKvNuZ6bQVPY93pwHM4-3JJPBYFD58WVdfOSfDilf1uA87g68n-VUHactwoNm7zTB960suiSdav7Y6aQMxQmTRsg6la4ahVXBZewxbo5oTP29VrpaubbxmH0eFKEwtt7PTxBwbGzWb1LH2jRamJHZbh4RT16XDeqxkPt5_eauCJt2XUJZxk1ws0ILq2jGIXw5jP6_BSTLeFwEKyctfFbi357cIZ5O0ZF0S_GVFx8F"/>
+</div>
+<!-- Cell 9 -->
+<div class="photo-grid-cell overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="healthy green smoothie in a glass jar surrounded by fresh spinach leaves and sliced kiwi" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCyjGWKgYdaJdsrvciKiALHN9URW9tunrnT7enxOpTsneU6pZLYpm5sqVtwagdicrAUxK0vNwDr6rkcp5NenQV0utFxDUpxz_pbVUJeWrMa-KPOWqnauhk89X8YPgnBrc1nk3EyC5vKLdnCk_RbmfqvW6lI74wBqay2PocKAwXhokqe74b7L-v6OTSPD4vxM5ZP1i-1FPsZsdjpvOVyAwCOTMv129kdilpNgT8Lt5QsfE6TfdXkp1tVTS-KVKwj1mxIji6sUEt4HHhI"/>
+</div>
+<!-- Cell 10 -->
+<div class="photo-grid-cell overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="fluffy whole-grain pancakes topped with honey and fresh blueberries, lifestyle food photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCkF3xSqS9gIo1tzwWqRQd0rwZMFE6IKGFIwFN82kWeABlG_7QhoL1Ij5sZmIb8bSrVPq6ZP_VRgBur-Eu3f5gup6kqdRtwmy5_ZKX4g8d1uSbwN9s1j-EtcnAcp2OYFa6AHdKUn_Sdjv5v7franvcHLXc13bPuLZnrUKYqT1TgFRSj-q3wDcKs3JE99xtB7p7XKke-jHQVedmJcV9uVyrYaiQ8RttHgnFtb64SiXWPCp-Tdy8cVnc8revZ8VDfdw9SlPTqLAohCg35"/>
+</div>
+<!-- Cell 11 -->
+<div class="photo-grid-cell overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="raw vegan energy balls made of dates and nuts arranged on a dark slate board" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCVdLohrWehYSn2coyMOZHZ8xJumHkQUdjVyVeUbsNtqa9FWJpXhf-z7WLk3jz_6BWfj6EnVFAlvEmjW7WTnlA2MycZesCbAFCPpV5aj_PzjzYqUN-rvd7zxhjsfk-0ISMM8HpsYHtF3plVo7TvMm-xjvXkIQbjhcrMwDD-itpLVJTHgK-U5FQ1GbS-3Eui7KXOdS9tKogFQgwRPHAZ6_P6uQYRrSS7885PZNn5VXJNE4lWBlLVdUnuKp7YZAux-svUDL79iv7qZve_"/>
+</div>
+<!-- Cell 12 -->
+<div class="photo-grid-cell overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="freshly prepared poke bowl with ahi tuna, edamame, and pickled ginger on a clean white surface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBKAveD7VuZJwQeWbO2lxwO-GUOYVaiZumHMie4iKPghMVs8n3vc6y0JxsVCRd8w7j_3DQEvz0-OZQWgJQdl4U24-mLPL63G4Dbgv9LFnafRShFMupB7W8ZxeRafl1OlgY8f5jhwqlLoz88Hz96qDZEIN9Q26EcKdCVyehu9JAnwsomq-23ZPnV-_HMkYPJAe3Jq7MtMZI3KHgAq7KLApg6dw41692KVS18ui_4dwNg0FHMdofdxIJQ5lufPvtgmKsG7RhRLFovq1Js"/>
+</div>
+<!-- Cell 13 -->
+<div class="photo-grid-cell overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="home-baked granola with greek yogurt and sliced almonds in a glass bowl, morning light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9crR6mNtvylUJ-PsiDJpQYxJN_AUac3HZWb72ZdYLKRdigB5ZquztFSAnqd2Aoc-mUtK89_Y-PAabqXVU9XGH7-icHoGHTw7zmOVuIWhDi-VvNWpa7eS-b7QhFtgXK-wIiIdb00LmC31tNY8Ye9BTUv-9miO-uYg2XKJoHeqC1Scscj0aYTMlIUGBM2UKBgkU7zJPDCh-KpWFWB4RvCiC7J3hqptAKrxTyxS_5aG2ntJoGVj1SlhNjvrmU3bg1tjn1qGYjN0NLgid"/>
+</div>
+<!-- Cell 14 -->
+<div class="photo-grid-cell overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="close-up of roasted butternut squash soup with a drizzle of cream and toasted seeds" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBbEHbkQ874zUgLDhjFqdhcZbpHa9US_Wij931ZYH1rZgDX6KgI0RPCKfjG5NNLjP0vWlVsbrjK0aR7zdtSqZuAw7YCccLLeNlpRohklhQLySLRKqY9el66xIfub2o6EVC1AD3gugF9Z1TqmYa6cWsSPvyMkjOu1vmBVrNUX5gg8r99u8_F1VJ8ZiZBKPVx7OCjQpekBqm_3qhwEUB5jJY9HOrJhC1D7Ux0PLztK5MHoo8Hnfi8MQ6l6qP79plgj4pczoJjfhUUac0F"/>
+</div>
+<!-- Cell 15 -->
+<div class="photo-grid-cell overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="balanced meal prep containers with grilled salmon, brown rice, and steamed broccoli" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBV5aTvjwRfloE0r5UKAH_GcAi3kbyayXYVkWmxq6QvJuqgOmZHT5yJ3FmxR8r5Mbin1uBuva-3yoCt_L3aHNNXf_AGhr2WpMaYb9jk0HdEOtTEq3pjHLFO2sZZU-JQKA-KayDvBMyf1l16FKV53P_Bq-IJsg6p7ouTgaTrKTcHJxuRRalyszw4DA6BxEKdHcqJ8oWooHACWFVK7XxSTiDK8N92OkPwIQP516H07Uw-eg8WBe0sACCInubbWbW_NqckzUK-2XnS4Pc_"/>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full rounded-t-2xl z-50 bg-white/95 dark:bg-slate-900/95 backdrop-blur-lg border-t border-slate-100 dark:border-slate-800 shadow-[0_-4px_12px_rgba(0,0,0,0.04)] flex justify-around items-center h-20 px-4 pb-safe">
+<div class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-slate-600 transition-all active:scale-95 duration-150 ease-out">
+<span class="material-symbols-outlined" data-icon="home_app_logo">home_app_logo</span>
+<span class="font-inter text-[11px] font-medium uppercase tracking-wider mt-1">Home</span>
+</div>
+<div class="flex flex-col items-center justify-center text-emerald-700 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-900/30 rounded-xl px-3 py-1 transition-all active:scale-95 duration-150 ease-out">
+<span class="material-symbols-outlined" data-icon="camera_enhance" style="font-variation-settings: 'FILL' 1;">camera_enhance</span>
+<span class="font-inter text-[11px] font-medium uppercase tracking-wider mt-1">Analyze</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-slate-600 transition-all active:scale-95 duration-150 ease-out">
+<span class="material-symbols-outlined" data-icon="receipt_long">receipt_long</span>
+<span class="font-inter text-[11px] font-medium uppercase tracking-wider mt-1">History</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-slate-600 transition-all active:scale-95 duration-150 ease-out">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-inter text-[11px] font-medium uppercase tracking-wider mt-1">Profile</span>
+</div>
+</nav>
+</body></html>

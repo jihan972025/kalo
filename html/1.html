@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-error": "#ffffff",
+                    "secondary-container": "#b0f1cc",
+                    "secondary-fixed": "#b0f1cc",
+                    "background": "#fcf9f8",
+                    "surface-tint": "#2c694e",
+                    "primary-fixed-dim": "#95d4b3",
+                    "outline": "#707973",
+                    "on-secondary-fixed": "#002113",
+                    "on-error-container": "#93000a",
+                    "tertiary-fixed-dim": "#b3cdb7",
+                    "secondary-fixed-dim": "#94d4b1",
+                    "surface-container-high": "#eae7e7",
+                    "tertiary": "#364d3c",
+                    "on-tertiary": "#ffffff",
+                    "surface-container": "#f0eded",
+                    "on-background": "#1b1b1b",
+                    "error-container": "#ffdad6",
+                    "inverse-on-surface": "#f3f0ef",
+                    "on-primary": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-container-low": "#f6f3f2",
+                    "secondary": "#2b694d",
+                    "on-tertiary-fixed-variant": "#354c3b",
+                    "on-secondary-fixed-variant": "#0c5136",
+                    "on-primary-fixed-variant": "#0e5138",
+                    "surface-dim": "#dcd9d9",
+                    "tertiary-container": "#4d6553",
+                    "outline-variant": "#bfc9c1",
+                    "on-tertiary-fixed": "#092012",
+                    "on-surface": "#1b1b1b",
+                    "surface-bright": "#fcf9f8",
+                    "primary": "#0f5238",
+                    "tertiary-fixed": "#cee9d3",
+                    "primary-fixed": "#b1f0ce",
+                    "error": "#ba1a1a",
+                    "surface": "#fcf9f8",
+                    "surface-container-highest": "#e5e2e1",
+                    "on-surface-variant": "#404943",
+                    "inverse-primary": "#95d4b3",
+                    "on-secondary-container": "#327053",
+                    "surface-variant": "#e5e2e1",
+                    "on-primary-fixed": "#002114",
+                    "primary-container": "#2d6a4f",
+                    "inverse-surface": "#313030",
+                    "on-tertiary-container": "#c6e1ca",
+                    "on-secondary": "#ffffff",
+                    "on-primary-container": "#a8e7c5"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin": "20px",
+                    "gutter": "16px",
+                    "base": "4px",
+                    "xl": "32px",
+                    "sm": "8px",
+                    "md": "16px",
+                    "lg": "24px",
+                    "xs": "4px"
+            },
+            "fontFamily": {
+                    "body-sm": ["Inter"],
+                    "headline-sm": ["Inter"],
+                    "headline-lg": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "label-sm": ["Inter"],
+                    "label-lg": ["Inter"],
+                    "label-md": ["Inter"],
+                    "body-md": ["Inter"],
+                    "headline-md": ["Inter"]
+            },
+            "fontSize": {
+                    "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "headline-sm": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "label-sm": ["10px", {"lineHeight": "14px", "fontWeight": "500"}],
+                    "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                    "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "500"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .camera-overlay-gradient {
+            background: linear-gradient(to bottom, rgba(0,0,0,0.6) 0%, rgba(0,0,0,0) 20%, rgba(0,0,0,0) 80%, rgba(0,0,0,0.7) 100%);
+        }
+        .shutter-outer {
+            padding: 4px;
+            border: 3px solid white;
+        }
+        body {
+            min-height: 100dvh;
+            overflow: hidden;
+        }
+    </style>
+</head>
+<body class="bg-black font-body-md">
+<!-- Full Screen Camera Viewfinder -->
+<div class="relative h-screen w-full flex flex-col overflow-hidden">
+<!-- Viewfinder Background (Occupies Entire Screen) -->
+<img alt="Healthy food being scanned" class="absolute inset-0 w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDppjMdey0s9fk3tOMDO5CBVQzwLqmsNV0dmBf9ClagHC5-D8RjbFMAx-_ljtzoW5G3UKr7CrP6CdtRniJ_aTsnRRHp2Y1CfECC_rUPS-3LbbQgcfKrYH4fOvcnpfGwcKm-HS_HzNT0fCh_BuUxUnn0DePheSvzb_2XeZx5c2N3TvrMcnuC7m-AacrWoMSEsc6LUxg_qMlG7ldrkxwYRRW4tI4ieVcruqQDSv7h_FaQ0NZPLUgAsI-bf1VzJuFthprfiOwlNU0QGD7x"/>
+<!-- Top and Bottom Gradient Overlays -->
+<div class="absolute inset-0 camera-overlay-gradient pointer-events-none"></div>
+<!-- Header Overlay (Transparent) -->
+<header class="absolute top-0 left-0 w-full z-50 flex justify-between items-center px-5 pt-12 pb-6">
+
+</header>
+<!-- Mode Selector Chips Overlay -->
+<!-- Camera Controls Overlay (Transparent Bottom Section) -->
+<div class="absolute bottom-16 left-0 w-full z-40 pb-10 px-10 flex items-center justify-between">
+<!-- Gallery Trigger -->
+<button class="flex flex-col items-center gap-1 group">
+<div class="w-12 h-12 rounded-full bg-white/10 backdrop-blur-xl border border-white/20 flex items-center justify-center text-white group-hover:bg-white/20 transition-all active:scale-90">
+<span class="material-symbols-outlined" data-icon="photo_library">photo_library</span>
+</div>
+<span class="text-white/80 text-[10px] font-medium tracking-wider uppercase">Gallery</span>
+</button>
+<!-- Main Shutter Button -->
+<button class="relative flex items-center justify-center active:scale-90 transition-transform duration-200">
+<div class="shutter-outer rounded-full border-white/60">
+<div class="w-16 h-16 bg-white rounded-full flex items-center justify-center">
+<div class="w-[58px] h-[58px] border-2 border-slate-100 rounded-full"></div>
+</div>
+</div>
+</button>
+<!-- Switch Camera Trigger -->
+<button class="flex flex-col items-center gap-1 group">
+<div class="w-12 h-12 rounded-full bg-white/10 backdrop-blur-xl border border-white/20 flex items-center justify-center text-white group-hover:bg-white/20 transition-all active:scale-90">
+<span class="material-symbols-outlined" data-icon="flip_camera_ios">flip_camera_ios</span>
+</div>
+</button>
+</div>
+<!-- Bottom Navigation Overlay (Semi-transparent) -->
+<nav class="absolute bottom-0 left-0 w-full z-50 bg-black/20 backdrop-blur-3xl border-t border-white/10 flex justify-around items-center px-4 pb-6 pt-3 md:hidden">
+<button class="flex flex-col items-center justify-center text-white/40 px-5 py-1.5 active:text-white transition-colors">
+<span class="material-symbols-outlined" data-icon="description">description</span>
+</button>
+<button class="flex flex-col items-center justify-center text-white/40 px-5 py-1.5 active:text-white transition-colors">
+<span class="material-symbols-outlined" data-icon="analytics">analytics</span>
+</button>
+<button class="flex flex-col items-center justify-center bg-emerald-500/20 text-emerald-400 rounded-2xl px-5 py-1.5">
+<span class="material-symbols-outlined" data-icon="photo_camera" style="font-variation-settings: 'FILL' 1;">photo_camera</span>
+</button>
+<button class="flex flex-col items-center justify-center text-white/40 px-5 py-1.5 active:text-white transition-colors">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+</button>
+</nav>
+</div>
+</body></html>

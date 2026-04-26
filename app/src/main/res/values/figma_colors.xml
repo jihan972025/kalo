@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Figma Profile Design Colors -->
+    <color name="figma_card_bg">#FFF0EDED</color>
+    <color name="figma_card_light_bg">#FFF6F3F2</color>
+    <color name="figma_primary">#FF0F5238</color>
+    <color name="figma_text_secondary">#FF707973</color>
+</resources>

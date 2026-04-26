@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Fork -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M8.5,3L8.5,13C8.5,13.8 7.8,14.5 7,14.5C6.2,14.5 5.5,13.8 5.5,13L5.5,3L4,3L4,13C4,14.7 5.3,16 7,16L7,21L9,21L9,16C10.7,16 12,14.7 12,13L12,3L10.5,3L10.5,8L9,8L9,3L8.5,3Z" />
+
+    <!-- Knife -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M16,3L16,13C16,14.7 17.3,16 19,16L19,21L21,21L21,16L21,3C21,3 18,3.9 16,3Z" />
+</vector>

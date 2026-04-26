@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Name -->
+    <string name="app_name">Kalo</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">Chào mừng đến với Kalo</string>
+    <string name="onboarding_desc_1">Ứng dụng theo dõi dinh dưỡng cá nhân cho lối sống khỏe mạnh hơn</string>
+    <string name="onboarding_title_2">Theo dõi Bữa ăn</string>
+    <string name="onboarding_desc_2">Chỉ cần chụp ảnh và nhận phân tích dinh dưỡng ngay lập tức</string>
+    <string name="onboarding_title_3">Giám sát Tiến độ</string>
+    <string name="onboarding_desc_3">Xem xu hướng calo hàng ngày, hàng tuần và hàng tháng</string>
+    <string name="onboarding_title_4">Đạt được Mục tiêu</string>
+    <string name="onboarding_desc_4">Đi đúng hướng với khuyến nghị calo được cá nhân hóa</string>
+    <string name="onboarding_step_2">BƯỚC 2 TRÊN 4</string>
+    <string name="onboarding_step_3">BƯỚC 3 TRÊN 4</string>
+    <string name="onboarding_progress_50">Hoàn thành 50%</string>
+    <string name="onboarding_progress_75">Hoàn thành 75%</string>
+    <string name="skip">Bỏ qua</string>
+    <string name="back">Quay lại</string>
+    <string name="next">Tiếp theo</string>
+    <string name="get_started">Bắt đầu</string>
+    <string name="physical_metrics">Chỉ số Cơ thể</string>
+    <string name="physical_metrics_desc">Cho chúng tôi biết một chút về bản thân để giúp chúng tôi cá nhân hóa hành trình sức khỏe của bạn.</string>
+    <string name="physical_metrics_info">Những chỉ số này giúp chúng tôi tính toán BMR của bạn và đề xuất mục tiêu calo hiệu quả nhất cho mục tiêu của bạn.</string>
+    <string name="activity_and_goals">Hoạt động &amp; Mục tiêu</string>
+    <string name="how_active_are_you">Bạn năng động như thế nào?</string>
+    <string name="activity_level_desc">Chọn mức độ hoạt động hàng ngày điển hình của bạn để giúp chúng tôi tính toán nhu cầu calo của bạn một cách chính xác.</string>
+    <string name="sedentary_desc">Công việc văn phòng, rất ít tập thể dục</string>
+    <string name="lightly_active_desc">Tập thể dục nhẹ 1-3 ngày/tuần</string>
+    <string name="moderately_active_desc">Tập thể dục vừa phải 3-5 ngày/tuần</string>
+    <string name="very_active_desc">Tập thể dục mạnh 6-7 ngày/tuần</string>
+    <string name="metabolic_breakdown">Phân tích Trao đổi chất</string>
+    <string name="recommended_goal">Mục tiêu Đề xuất</string>
+    <string name="weight_loss">Giảm cân</string>
+    <string name="manual_override">Cài đặt Thủ công</string>
+    <string name="youre_all_set">Bạn đã sẵn sàng!</string>
+    <string name="welcome_journey">Chào mừng bạn đến với hành trình hướng tới sức khỏe dễ dàng với kalo.</string>
+    <string name="nutritious_foundation">Nền tảng Dinh dưỡng</string>
+    <string name="ai_meal_tracking">Theo dõi Bữa ăn bằng AI</string>
+    <string name="water_reminders">Nhắc nhở Uống nước</string>
+    <string name="activity_sync">Đồng bộ Hoạt động</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_analyze">Phân tích</string>
+    <string name="nav_history">Lịch sử</string>
+    <string name="nav_profile">Hồ sơ</string>
+
+    <!-- MainActivity -->
+    <string name="main_title">Phân tích Thực phẩm</string>
+    <string name="take_photo">Chụp ảnh</string>
+    <string name="choose_photo">Chọn từ Thư viện</string>
+    <string name="gallery_feature">Tính năng thư viện</string>
+
+    <!-- AnalysisActivity -->
+    <string name="analyzing">Đang phân tích thức ăn của bạn…</string>
+    <string name="ai_analyzing">AI đang phân tích hàm lượng dinh dưỡng</string>
+    <string name="analysis_failed">Phân tích thất bại. Vui lòng thử lại.</string>
+
+    <!-- ResultActivity -->
+    <string name="analysis_result">Kết quả Phân tích</string>
+    <string name="calorie_info">Thông tin Calo</string>
+    <string name="total_calories">Tổng Calo</string>
+    <string name="kcal">kcal</string>
+    <string name="daily_limit">Giới hạn Hàng ngày</string>
+    <string name="ingredients">Thành phần</string>
+    <string name="nutrition_breakdown">Phân tích Dinh dưỡng</string>
+    <string name="protein">Protein</string>
+    <string name="carbs">Carbs</string>
+    <string name="fat">Chất béo</string>
+    <string name="photo_location">Vị trí Ảnh</string>
+    <string name="save">Lưu vào Nhật ký</string>
+    <string name="retake">Chụp lại</string>
+    <string name="saved_to_diary">Đã lưu vào nhật ký!</string>
+
+    <!-- ProfileActivity -->
+    <string name="profile_title">Hồ sơ</string>
+    <string name="personal_info">Thông tin Cá nhân</string>
+    <string name="age">Tuổi</string>
+    <string name="height">Chiều cao (cm)</string>
+    <string name="weight">Cân nặng (kg)</string>
+    <string name="gender">Giới tính</string>
+    <string name="male">Nam</string>
+    <string name="female">Nữ</string>
+    <string name="activity_level">Mức độ Hoạt động</string>
+    <string name="sedentary">Ít vận động</string>
+    <string name="lightly_active">Hoạt động Nhẹ</string>
+    <string name="moderately_active">Hoạt động Vừa phải</string>
+    <string name="very_active">Rất Năng động</string>
+    <string name="extra_active">Cực kỳ Năng động</string>
+    <string name="health_metrics">Chỉ số Sức khỏe</string>
+    <string name="bmi">BMI</string>
+    <string name="body_fat">Mô mỡ</string>
+    <string name="recommended_daily_goal">Mục tiêu Hàng ngày Được đề xuất</string>
+    <string name="personal_metrics">CHỈ SỐ CÁ NHÂN</string>
+    <string name="gender_identity">Bản sắc Giới tính</string>
+    <string name="other">Khác</string>
+    <string name="years">tuổi</string>
+    <string name="cm">cm</string>
+    <string name="kg">kg</string>
+    <string name="calculated_estimates">ƯỚC TÍNH ĐÃ TÍNH</string>
+    <string name="kcal_per_day">kcal / ngày</string>
+    <string name="bmr_label">BMR</string>
+    <string name="basal_metabolic_rate">Tỷ lệ Trao đổi Chất Cơ bản</string>
+    <string name="tdee_label">TDEE</string>
+    <string name="total_daily_expenditure">Tổng Chi tiêu Hàng ngày</string>
+    <string name="save_profile">Lưu Hồ sơ</string>
+    <string name="updates_note">Cập nhật sẽ có hiệu lực ngay lập tức trên tất cả nhật ký theo dõi.</string>
+    <string name="language">Ngôn ngữ</string>
+    <string name="select_language">Chọn Ngôn ngữ</string>
+    <string name="korean">한국어</string>
+    <string name="english">English</string>
+    <string name="japanese">日本語</string>
+    <string name="chinese">中文</string>
+    <string name="spanish">Español</string>
+    <string name="french">Français</string>
+    <string name="german">Deutsch</string>
+    <string name="vietnamese">Tiếng Việt</string>
+    <string name="thai">ไทย</string>
+    <string name="portuguese">Português</string>
+    <string name="language_changed">Đã thay đổi ngôn ngữ. Khởi động lại ứng dụng để áp dụng.</string>
+
+    <!-- HistoryActivity -->
+    <string name="history_title">Lịch sử</string>
+    <string name="daily">Hàng ngày</string>
+    <string name="weekly">Hàng tuần</string>
+    <string name="monthly">Hàng tháng</string>
+    <string name="kcal_left">KCAL CÒN LẠI</string>
+    <string name="within_goal">Trong Mục tiêu</string>
+    <string name="consumed">Đã tiêu thụ</string>
+    <string name="goal">Mục tiêu</string>
+    <string name="burned">Đã đốt cháy</string>
+    <string name="daily_calorie_goal">Mục tiêu Calo Hàng ngày</string>
+    <string name="maintain_weight">Duy trì cân nặng hiện tại</string>
+    <string name="edit">Chỉnh sửa</string>
+    <string name="today_meals">Bữa ăn Hôm nay</string>
+    <string name="weekly_trend">Xu hướng Tuần</string>
+    <string name="weekly_chart_placeholder">Biểu đồ xu hướng calo hàng tuần\n(Biểu đồ sẽ được triển khai với dữ liệu)</string>
+
+    <!-- Weekly Stats -->
+    <string name="calorie_trends">Xu hướng Calo</string>
+    <string name="last_7_days">Hiệu suất 7 ngày qua</string>
+    <string name="kcal_avg">KCAL TB</string>
+    <string name="avg_week">TB tuần này</string>
+    <string name="avg_daily_intake">Lượng Tiêu thụ TB Hàng ngày</string>
+    <string name="mon">T2</string>
+    <string name="tue">T3</string>
+    <string name="wed">T4</string>
+    <string name="thu">T5</string>
+    <string name="fri">T6</string>
+    <string name="sat">T7</string>
+    <string name="sun">CN</string>
+    <string name="summary">Tóm tắt</string>
+    <string name="average_daily_intake">Lượng Tiêu thụ Trung bình Hàng ngày</string>
+    <string name="peak_day">Ngày Cao điểm</string>
+    <string name="saturday">Thứ Bảy</string>
+    <string name="nutrient_balance">Cân bằng Dinh dưỡng</string>
+
+    <!-- Monthly Stats -->
+    <string name="daily_calorie_intake">LƯỢNG CALO HÀNG NGÀY</string>
+    <string name="avg_day">TB/ngày</string>
+    <string name="vs_last_month">so với tháng trước</string>
+    <string name="target">MỤC TIÊU</string>
+    <string name="highest_day">Ngày Cao nhất</string>
+    <string name="lowest_day">Ngày Thấp nhất</string>
+    <string name="day_1">Ngày 1</string>
+    <string name="day_15">Ngày 15</string>
+    <string name="day_30">Ngày 30</string>
+    <string name="goal_adherence_rate">Tỷ lệ Tuân thủ Mục tiêu</string>
+    <string name="avg_daily">TB Hàng ngày</string>
+    <string name="total_monthly">Tổng Hàng tháng</string>
+    <string name="sept_12th">12 tháng 9</string>
+    <string name="sept_28th">28 tháng 9</string>
+
+    <!-- Common -->
+    <string name="cancel">Hủy</string>
+    <string name="ok">OK</string>
+
+    <!-- Daily Status -->
+    <string name="below_goal">Dưới Mục tiêu</string>
+    <string name="over_goal">Vượt Mục tiêu</string>
+    <string name="meal_nutrients_format" formatted="false">P: %dg · C: %dg · C: %dg</string>
+
+    <!-- Activity Level Array -->
+    <string-array name="activity_levels">
+        <item>@string/sedentary</item>
+        <item>@string/lightly_active</item>
+        <item>@string/moderately_active</item>
+        <item>@string/very_active</item>
+        <item>@string/extra_active</item>
+    </string-array>
+</resources>
